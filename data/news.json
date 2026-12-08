@@ -1,0 +1,24 @@
+[
+  {
+    "id": "a1b2c3d4e5f60718",
+    "published_at": "2026-12-08 18:00 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "هشدار مشترک نهادهای سایبری درباره کمپین نفوذ به زیرساخت‌های حیاتی",
+    "title_en": "Joint Cyber Advisory Warns of Campaign Targeting Critical Infrastructure",
+    "summary_fa": "گزارش فنی جدید نشان می‌دهد گروه مهاجم از آسیب‌پذیری‌های اینترنتی برای دسترسی اولیه به شبکه‌های سازمانی استفاده می‌کند و وصله فوری توصیه شده است.",
+    "summary_en": "A new technical advisory indicates threat actors are exploiting internet-facing vulnerabilities for initial network access and urges immediate patching.",
+    "link": "https://therecord.media/"
+  },
+  {
+    "id": "1827364554637281",
+    "published_at": "2026-12-08 14:00 UTC",
+    "source": "Bellingcat",
+    "country": "Global",
+    "title_fa": "بررسی تصاویر ماهواره‌ای و داده‌های منبع‌باز از تحرکات لجستیکی منطقه‌ای",
+    "title_en": "Open-Source Review of Satellite Imagery and Regional Logistics Movements",
+    "summary_fa": "تحلیل تصاویر تجاری و نشانگرهای جغرافیایی، تغییرات اخیر در مسیرهای تدارکاتی و استقرار تجهیزات را مستند می‌کند.",
+    "summary_en": "Analysis of commercial imagery and geolocation indicators documents recent shifts in supply routes and equipment deployments.",
+    "link": "https://www.bellingcat.com/"
+  }
+]
