@@ -1,4 +1,4 @@
-name: SentinelBrief 6x Daily Update
+name: SentinelBrief RSS Update
 
 on:
   schedule:
@@ -9,36 +9,37 @@ permissions:
   contents: write
 
 jobs:
-  update-and-broadcast:
+  update-brief:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
 
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Fetch, translate, tag, and publish
+      - name: Run RSS engine
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python scripts/pipeline.py
+        run: python scripts/rss_engine.py
 
-      - name: Commit updated news data
+      - name: Commit and push data/news.json
         run: |
-          git config user.name "sentinel-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add data/news.json data/seen_ids.json
-          if ! git diff --staged --quiet; then
-            git commit -m "chore: update SentinelBrief real feed"
-            git pull --rebase --autostash origin main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if git diff --staged --quiet; then
+            echo "No changes in data/news.json"
+          else
+            git commit -m "chore: update SentinelBrief news feed"
             git push origin main
           fi
