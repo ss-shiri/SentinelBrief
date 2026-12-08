@@ -25,7 +25,7 @@ RSS_SOURCES = [
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; SentinelBriefBot/1.0; +https://github.com/ss-shiri/SentinelBrief)",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html, */*",
 }
 
@@ -55,38 +55,19 @@ def format_date(entry: dict) -> str:
 
 
 def crawl_rss(source: dict) -> list:
-    """کرالر: فید RSS را واکشی و آیتم‌ها را استخراج می‌کند."""
     try:
         resp = requests.get(source["url"], headers=HEADERS, timeout=20)
         resp.raise_for_status()
         parsed = feedparser.parse(resp.content)
         entries = getattr(parsed, "entries", []) or []
-        print(f"[CRAWL] {source['name']}: HTTP {resp.status_code}, {len(entries)} entries")
+        print(f"[CRAWL] {source['name']}: HTTP {resp.status_code}, entries={len(entries)}")
         return entries
     except Exception as exc:
         print(f"[CRAWL-ERR] {source['name']}: {exc}")
         return []
 
 
-def scrape_article_body(url: str, fallback_summary: str) -> str:
-    """اسکرپر: پاراگراف‌های اصلی صفحه خبر را می‌گیرد؛ در صورت خطا به خلاصه RSS برمی‌گردد."""
-    if not url or not url.startswith("http"):
-        return fallback_summary
-    try:
-        resp = requests.get(url, headers=HEADERS, timeout=15)
-        resp.raise_for_status()
-        paragraphs = re.findall(r"<p[^>]*>(.*?)</p>", resp.text, flags=re.S | re.I)
-        cleaned_paras = [clean_text(p, 400) for p in paragraphs]
-        meaningful = [p for p in cleaned_paras if len(p) > 50]
-        if meaningful:
-            return " ".join(meaningful[:4])[:900]
-        return fallback_summary
-    except Exception:
-        return fallback_summary
-
-
 def collect_from_rss(max_items: int = 20) -> list:
-    """کالکتور: آیتم‌های جدید را از کرالر می‌گیرد و با متن اسکرپ‌شده می‌سازد."""
     existing = []
     if NEWS_FILE.exists():
         try:
@@ -98,50 +79,12 @@ def collect_from_rss(max_items: int = 20) -> list:
 
     seen_ids = {row.get("id") for row in existing if isinstance(row, dict) and row.get("id")}
     collected = []
+    raw_seen_count = 0
+    skipped_empty = 0
+    skipped_duplicate = 0
 
     for src in RSS_SOURCES:
         entries = crawl_rss(src)
+        raw_seen_count += len(entries[:5])
         for entry in entries[:5]:
-            title = clean_text(entry.get("title") or "", 240)
-            link = (entry.get("link") or "").strip()
-            rss_summary = clean_text(entry.get("summary") or entry.get("description") or title, 400)
-
-            if not title:
-                continue
-            if not link:
-                link = src["url"]
-
-            item_id = make_id(link, title)
-            if item_id in seen_ids:
-                continue
-
-            body_text = scrape_article_body(link, rss_summary)
-            record = {
-                "id": item_id,
-                "published_at": format_date(entry),
-                "source": src["name"],
-                "country": src["country"],
-                "title_fa": title,
-                "title_en": title,
-                "summary_fa": body_text[:320],
-                "summary_en": body_text[:320],
-                "body": body_text,
-                "link": link,
-            }
-            collected.append(record)
-            seen_ids.add(item_id)
-
-            if len(collected) >= max_items:
-                break
-        if len(collected) >= max_items:
-            break
-
-    merged = (collected + existing)[:150]
-    NEWS_FILE.parent.mkdir(parents=True, exist_ok=True)
-    NEWS_FILE.write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[COLLECT] Added {len(collected)} new items -> Total: {len(merged)}")
-    return collected
-
-
-if __name__ == "__main__":
-    collect_from_rss()
+            title = clean_text(entry.get("title")
