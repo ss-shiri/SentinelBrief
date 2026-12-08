@@ -9,7 +9,6 @@ from pathlib import Path
 
 import feedparser
 import requests
-from bs4 import BeautifulSoup
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
@@ -17,7 +16,6 @@ NEWS_FILE = DATA_DIR / "news.json"
 SEEN_FILE = DATA_DIR / "seen_ids.json"
 
 SOURCES = [
-    # سایبری و تهدیدات (Threat Intelligence)
     {"name": "The Record", "country": "US", "url": "https://therecord.media/feed"},
     {"name": "CISA", "country": "US", "url": "https://www.cisa.gov/news.xml"},
     {"name": "NCSC UK", "country": "UK", "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"},
@@ -25,8 +23,6 @@ SOURCES = [
     {"name": "Unit 42", "country": "US", "url": "https://unit42.paloaltonetworks.com/feed/"},
     {"name": "Cisco Talos", "country": "US", "url": "https://blog.talosintelligence.com/rss/"},
     {"name": "Securelist", "country": "RU", "url": "https://securelist.com/feed/"},
-
-    # دفاعی، نظامی و OSINT
     {"name": "Bellingcat", "country": "Global", "url": "https://www.bellingcat.com/feed/"},
     {"name": "ISW", "country": "Global", "url": "https://www.understandingwar.org/rss.xml"},
     {"name": "The War Zone", "country": "US", "url": "https://www.twz.com/feed"},
@@ -56,10 +52,9 @@ def make_id(link: str, title: str) -> str:
 def clean_html_text(raw_html: str, max_len: int = 320) -> str:
     if not raw_html:
         return ""
-    soup = BeautifulSoup(raw_html, "html.parser")
-    text = soup.get_text(" ", strip=True)
-    text = re.sub(r"\s+", " ", text).strip()
-    return text[:max_len]
+    no_tags = re.sub(r"<[^>]+>", " ", raw_html)
+    unescaped = html.unescape(no_tags)
+    return re.sub(r"\s+", " ", unescaped).strip()[:max_len]
 
 
 def normalize_country(tag: str, fallback: str) -> str:
