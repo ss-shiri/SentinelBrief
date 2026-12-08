@@ -17,17 +17,13 @@ SEEN_FILE = DATA_DIR / "seen_ids.json"
 
 SOURCES = [
     {"name": "The Record", "country": "US", "url": "https://therecord.media/feed"},
+    {"name": "Bellingcat", "country": "Global", "url": "https://www.bellingcat.com/feed/"},
     {"name": "CISA", "country": "US", "url": "https://www.cisa.gov/news.xml"},
     {"name": "NCSC UK", "country": "UK", "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"},
     {"name": "Microsoft Security", "country": "US", "url": "https://www.microsoft.com/en-us/security/blog/feed/"},
     {"name": "Unit 42", "country": "US", "url": "https://unit42.paloaltonetworks.com/feed/"},
     {"name": "Cisco Talos", "country": "US", "url": "https://blog.talosintelligence.com/rss/"},
     {"name": "Securelist", "country": "RU", "url": "https://securelist.com/feed/"},
-    {"name": "Bellingcat", "country": "Global", "url": "https://www.bellingcat.com/feed/"},
-    {"name": "ISW", "country": "Global", "url": "https://www.understandingwar.org/rss.xml"},
-    {"name": "The War Zone", "country": "US", "url": "https://www.twz.com/feed"},
-    {"name": "War on the Rocks", "country": "US", "url": "https://warontherocks.com/feed/"},
-    {"name": "Defense News", "country": "US", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/"},
     {"name": "Lawfare", "country": "US", "url": "https://www.lawfaremedia.org/rss.xml"},
     {"name": "RFE/RL", "country": "Global", "url": "https://www.rferl.org/api/zrqiteuuir"},
 ]
@@ -36,11 +32,11 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
-MAX_ITEMS_PER_RUN = 12
+MAX_ITEMS_PER_RUN = 15
 MAX_ARCHIVE_ITEMS = 240
 MAX_SEEN_IDS = 1500
 REQUEST_HEADERS = {
-    "User-Agent": "SentinelBriefBot/1.0 (+https://github.com/sentinel-brief)"
+    "User-Agent": "Mozilla/5.0 (compatible; SentinelBriefBot/1.0; +https://github.com)"
 }
 
 
@@ -72,7 +68,8 @@ def load_json(path: Path, default):
     try:
         with path.open("r", encoding="utf-8") as f:
             return json.load(f)
-    except Exception:
+    except Exception as exc:
+        print(f"[WARN] Failed to read {path.name}: {exc}")
         return default
 
 
@@ -82,13 +79,17 @@ def save_json(path: Path, payload) -> None:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
 
-def fetch_feed(url: str):
+def fetch_entries(src: dict) -> list:
     try:
-        resp = requests.get(url, headers=REQUEST_HEADERS, timeout=20)
+        resp = requests.get(src["url"], headers=REQUEST_HEADERS, timeout=20)
         resp.raise_for_status()
-        return feedparser.parse(resp.content)
-    except Exception:
-        return feedparser.parse(url)
+        parsed = feedparser.parse(resp.content)
+        entries = getattr(parsed, "entries", []) or []
+        print(f"[FEED] {src['name']}: {len(entries)} entries")
+        return entries
+    except Exception as exc:
+        print(f"[ERROR] {src['name']} ({src['url']}): {exc}")
+        return []
 
 
 def enrich_with_gemini(title_en: str, summary_en: str, default_country: str) -> dict:
@@ -131,7 +132,8 @@ def enrich_with_gemini(title_en: str, summary_en: str, default_country: str) -> 
             "summary_fa": str(parsed.get("summary_fa") or fallback["summary_fa"]).strip(),
             "country": normalize_country(str(parsed.get("country") or ""), default_country),
         }
-    except Exception:
+    except Exception as exc:
+        print(f"[WARN] Gemini fallback for '{title_en[:40]}': {exc}")
         return fallback
 
 
@@ -164,8 +166,11 @@ def send_to_telegram(item: dict) -> bool:
     }
     try:
         r = requests.post(url, json=payload, timeout=20)
+        if not r.ok:
+            print(f"[WARN] Telegram API response {r.status_code}: {r.text[:160]}")
         return r.ok
-    except Exception:
+    except Exception as exc:
+        print(f"[WARN] Telegram send failed: {exc}")
         return False
 
 
@@ -176,9 +181,7 @@ def main() -> None:
     new_items = []
 
     for src in SOURCES:
-        parsed = fetch_feed(src["url"])
-        entries = getattr(parsed, "entries", []) or []
-
+        entries = fetch_entries(src)
         for entry in entries[:5]:
             title_en = clean_html_text(entry.get("title") or "", max_len=240)
             link = (entry.get("link") or "").strip()
@@ -216,6 +219,7 @@ def main() -> None:
         if len(new_items) >= MAX_ITEMS_PER_RUN:
             break
 
+    print(f"[INFO] New items collected: {len(new_items)}")
     if new_items:
         updated_archive = (new_items + archive)[:MAX_ARCHIVE_ITEMS]
         trimmed_seen = list(dict.fromkeys(seen_list))[-MAX_SEEN_IDS:]
