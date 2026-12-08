@@ -1,28 +1,39 @@
 import hashlib
+import html
 import json
 import os
+import re
 import time
 from datetime import datetime, timezone
 from pathlib import Path
 
 import feedparser
 import requests
+from bs4 import BeautifulSoup
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 NEWS_FILE = DATA_DIR / "news.json"
 SEEN_FILE = DATA_DIR / "seen_ids.json"
 
-# لیست منابع اولیه با تگ پیش‌فرض منبع و کشور (قابل توسعه)
 SOURCES = [
+    # سایبری و تهدیدات (Threat Intelligence)
     {"name": "The Record", "country": "US", "url": "https://therecord.media/feed"},
-    {"name": "Bellingcat", "country": "Global", "url": "https://www.bellingcat.com/feed/"},
-    {"name": "ISW", "country": "Global", "url": "https://www.understandingwar.org/rss.xml"},
     {"name": "CISA", "country": "US", "url": "https://www.cisa.gov/news.xml"},
     {"name": "NCSC UK", "country": "UK", "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"},
+    {"name": "Microsoft Security", "country": "US", "url": "https://www.microsoft.com/en-us/security/blog/feed/"},
+    {"name": "Unit 42", "country": "US", "url": "https://unit42.paloaltonetworks.com/feed/"},
+    {"name": "Cisco Talos", "country": "US", "url": "https://blog.talosintelligence.com/rss/"},
+    {"name": "Securelist", "country": "RU", "url": "https://securelist.com/feed/"},
+
+    # دفاعی، نظامی و OSINT
+    {"name": "Bellingcat", "country": "Global", "url": "https://www.bellingcat.com/feed/"},
+    {"name": "ISW", "country": "Global", "url": "https://www.understandingwar.org/rss.xml"},
+    {"name": "The War Zone", "country": "US", "url": "https://www.twz.com/feed"},
     {"name": "War on the Rocks", "country": "US", "url": "https://warontherocks.com/feed/"},
     {"name": "Defense News", "country": "US", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/"},
     {"name": "Lawfare", "country": "US", "url": "https://www.lawfaremedia.org/rss.xml"},
+    {"name": "RFE/RL", "country": "Global", "url": "https://www.rferl.org/api/zrqiteuuir"},
 ]
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
@@ -31,6 +42,10 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
 MAX_ITEMS_PER_RUN = 12
 MAX_ARCHIVE_ITEMS = 240
+MAX_SEEN_IDS = 1500
+REQUEST_HEADERS = {
+    "User-Agent": "SentinelBriefBot/1.0 (+https://github.com/sentinel-brief)"
+}
 
 
 def make_id(link: str, title: str) -> str:
@@ -38,11 +53,32 @@ def make_id(link: str, title: str) -> str:
     return hashlib.sha256(raw).hexdigest()[:16]
 
 
+def clean_html_text(raw_html: str, max_len: int = 320) -> str:
+    if not raw_html:
+        return ""
+    soup = BeautifulSoup(raw_html, "html.parser")
+    text = soup.get_text(" ", strip=True)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text[:max_len]
+
+
+def normalize_country(tag: str, fallback: str) -> str:
+    cleaned = re.sub(r"[^A-Za-z0-9_-]", "", (tag or "").strip())
+    if not cleaned:
+        return fallback
+    if cleaned.lower() == "global":
+        return "Global"
+    return cleaned.upper()[:10]
+
+
 def load_json(path: Path, default):
     if not path.exists():
         return default
-    with path.open("r", encoding="utf-8") as f:
-        return json.load(f)
+    try:
+        with path.open("r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
 
 
 def save_json(path: Path, payload) -> None:
@@ -51,11 +87,20 @@ def save_json(path: Path, payload) -> None:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
 
+def fetch_feed(url: str):
+    try:
+        resp = requests.get(url, headers=REQUEST_HEADERS, timeout=20)
+        resp.raise_for_status()
+        return feedparser.parse(resp.content)
+    except Exception:
+        return feedparser.parse(url)
+
+
 def enrich_with_gemini(title_en: str, summary_en: str, default_country: str) -> dict:
     fallback = {
         "title_fa": title_en,
         "summary_fa": summary_en[:240] if summary_en else title_en,
-        "country": default_country,
+        "country": normalize_country(default_country, "Global"),
     }
     if not GEMINI_API_KEY:
         return fallback
@@ -89,7 +134,7 @@ def enrich_with_gemini(title_en: str, summary_en: str, default_country: str) -> 
         return {
             "title_fa": str(parsed.get("title_fa") or title_en).strip(),
             "summary_fa": str(parsed.get("summary_fa") or fallback["summary_fa"]).strip(),
-            "country": str(parsed.get("country") or default_country).strip() or default_country,
+            "country": normalize_country(str(parsed.get("country") or ""), default_country),
         }
     except Exception:
         return fallback
@@ -99,20 +144,27 @@ def send_to_telegram(item: dict) -> bool:
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
         return False
 
+    source_esc = html.escape(item["source"])
+    country_esc = html.escape(item["country"])
+    title_fa_esc = html.escape(item["title_fa"])
+    summary_fa_esc = html.escape(item["summary_fa"])
+    title_en_esc = html.escape(item["title_en"])
+    link_esc = html.escape(item["link"], quote=True)
+
     message = (
-        f"🛡 *SentinelBrief*\n"
-        f"🏷 منبع: `{item['source']}` | 🌍 کشور: `#{item['country']}`\n\n"
-        f"*{item['title_fa']}*\n"
-        f"{item['summary_fa']}\n\n"
-        f"🇬🇧 _{item['title_en']}_\n"
-        f"🔗 [مشاهده منبع اصلی]({item['link']})"
+        f"🛡 <b>SentinelBrief</b>\n"
+        f"🏷 منبع: <code>{source_esc}</code> | 🌍 کشور: <code>#{country_esc}</code>\n\n"
+        f"<b>{title_fa_esc}</b>\n"
+        f"{summary_fa_esc}\n\n"
+        f"🇬🇧 <i>{title_en_esc}</i>\n"
+        f"🔗 <a href=\"{link_esc}\">مشاهده منبع اصلی</a>"
     )
 
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
     payload = {
         "chat_id": TELEGRAM_CHAT_ID,
         "text": message,
-        "parse_mode": "Markdown",
+        "parse_mode": "HTML",
         "disable_web_page_preview": False,
     }
     try:
@@ -124,26 +176,25 @@ def send_to_telegram(item: dict) -> bool:
 
 def main() -> None:
     archive = load_json(NEWS_FILE, [])
-    seen_ids = set(load_json(SEEN_FILE, []))
+    seen_list = load_json(SEEN_FILE, [])
+    seen_set = set(seen_list)
     new_items = []
 
     for src in SOURCES:
-        try:
-            parsed = feedparser.parse(src["url"])
-        except Exception:
-            continue
+        parsed = fetch_feed(src["url"])
+        entries = getattr(parsed, "entries", []) or []
 
-        for entry in parsed.entries[:5]:
-            title_en = (entry.get("title") or "").strip()
+        for entry in entries[:5]:
+            title_en = clean_html_text(entry.get("title") or "", max_len=240)
             link = (entry.get("link") or "").strip()
-            summary_raw = (entry.get("summary") or entry.get("description") or "").strip()
-            summary_clean = " ".join(summary_raw.replace("\n", " ").split())[:320]
+            summary_raw = entry.get("summary") or entry.get("description") or ""
+            summary_clean = clean_html_text(summary_raw, max_len=320)
 
             if not title_en or not link:
                 continue
 
             item_id = make_id(link, title_en)
-            if item_id in seen_ids:
+            if item_id in seen_set:
                 continue
 
             enriched = enrich_with_gemini(title_en, summary_clean, src["country"])
@@ -161,17 +212,20 @@ def main() -> None:
                 "link": link,
             }
             new_items.append(record)
-            seen_ids.add(item_id)
+            seen_set.add(item_id)
+            seen_list.append(item_id)
 
             if len(new_items) >= MAX_ITEMS_PER_RUN:
                 break
+
         if len(new_items) >= MAX_ITEMS_PER_RUN:
             break
 
     if new_items:
         updated_archive = (new_items + archive)[:MAX_ARCHIVE_ITEMS]
+        trimmed_seen = list(dict.fromkeys(seen_list))[-MAX_SEEN_IDS:]
         save_json(NEWS_FILE, updated_archive)
-        save_json(SEEN_FILE, sorted(seen_ids))
+        save_json(SEEN_FILE, trimmed_seen)
 
         for item in reversed(new_items):
             send_to_telegram(item)
