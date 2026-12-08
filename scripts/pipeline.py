@@ -16,9 +16,9 @@ NEWS_FILE = DATA_DIR / "news.json"
 SEEN_FILE = DATA_DIR / "seen_ids.json"
 
 SOURCES = [
+    {"name": "CISA", "country": "US", "url": "https://www.cisa.gov/news.xml"},
     {"name": "The Record", "country": "US", "url": "https://therecord.media/feed"},
     {"name": "Bellingcat", "country": "Global", "url": "https://www.bellingcat.com/feed/"},
-    {"name": "CISA", "country": "US", "url": "https://www.cisa.gov/news.xml"},
     {"name": "NCSC UK", "country": "UK", "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"},
     {"name": "Microsoft Security", "country": "US", "url": "https://www.microsoft.com/en-us/security/blog/feed/"},
     {"name": "Unit 42", "country": "US", "url": "https://unit42.paloaltonetworks.com/feed/"},
@@ -34,9 +34,10 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
 MAX_ITEMS_PER_RUN = 15
 MAX_ARCHIVE_ITEMS = 240
-MAX_SEEN_IDS = 1500
+MAX_SEEN_IDS = 2000
 REQUEST_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; SentinelBriefBot/1.0; +https://github.com)"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
 }
 
 
@@ -67,9 +68,10 @@ def load_json(path: Path, default):
         return default
     try:
         with path.open("r", encoding="utf-8") as f:
-            return json.load(f)
+            data = json.load(f)
+            return data if isinstance(data, type(default)) else default
     except Exception as exc:
-        print(f"[WARN] Failed to read {path.name}: {exc}")
+        print(f"[WARN] Failed reading {path.name}: {exc}")
         return default
 
 
@@ -85,11 +87,22 @@ def fetch_entries(src: dict) -> list:
         resp.raise_for_status()
         parsed = feedparser.parse(resp.content)
         entries = getattr(parsed, "entries", []) or []
-        print(f"[FEED] {src['name']}: {len(entries)} entries")
+        print(f"[FEED] {src['name']}: HTTP {resp.status_code}, {len(entries)} entries")
         return entries
     except Exception as exc:
         print(f"[ERROR] {src['name']} ({src['url']}): {exc}")
         return []
+
+
+def format_published_date(entry: dict) -> str:
+    parsed_time = entry.get("published_parsed") or entry.get("updated_parsed")
+    if parsed_time:
+        try:
+            dt = datetime(*parsed_time[:6], tzinfo=timezone.utc)
+            return dt.strftime("%Y-%m-%d %H:%M UTC")
+        except Exception:
+            pass
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
 
 def enrich_with_gemini(title_en: str, summary_en: str, default_country: str) -> dict:
@@ -133,7 +146,7 @@ def enrich_with_gemini(title_en: str, summary_en: str, default_country: str) -> 
             "country": normalize_country(str(parsed.get("country") or ""), default_country),
         }
     except Exception as exc:
-        print(f"[WARN] Gemini fallback for '{title_en[:40]}': {exc}")
+        print(f"[WARN] Gemini skipped/fallback: {exc}")
         return fallback
 
 
@@ -167,10 +180,10 @@ def send_to_telegram(item: dict) -> bool:
     try:
         r = requests.post(url, json=payload, timeout=20)
         if not r.ok:
-            print(f"[WARN] Telegram API response {r.status_code}: {r.text[:160]}")
+            print(f"[WARN] Telegram API {r.status_code}: {r.text[:160]}")
         return r.ok
     except Exception as exc:
-        print(f"[WARN] Telegram send failed: {exc}")
+        print(f"[WARN] Telegram failed: {exc}")
         return False
 
 
@@ -182,7 +195,7 @@ def main() -> None:
 
     for src in SOURCES:
         entries = fetch_entries(src)
-        for entry in entries[:5]:
+        for entry in entries[:6]:
             title_en = clean_html_text(entry.get("title") or "", max_len=240)
             link = (entry.get("link") or "").strip()
             summary_raw = entry.get("summary") or entry.get("description") or ""
@@ -196,11 +209,11 @@ def main() -> None:
                 continue
 
             enriched = enrich_with_gemini(title_en, summary_clean, src["country"])
-            now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+            pub_date = format_published_date(entry)
 
             record = {
                 "id": item_id,
-                "published_at": now_iso,
+                "published_at": pub_date,
                 "source": src["name"],
                 "country": enriched["country"],
                 "title_fa": enriched["title_fa"],
@@ -219,7 +232,7 @@ def main() -> None:
         if len(new_items) >= MAX_ITEMS_PER_RUN:
             break
 
-    print(f"[INFO] New items collected: {len(new_items)}")
+    print(f"[INFO] Real new items collected: {len(new_items)}")
     if new_items:
         updated_archive = (new_items + archive)[:MAX_ARCHIVE_ITEMS]
         trimmed_seen = list(dict.fromkeys(seen_list))[-MAX_SEEN_IDS:]
