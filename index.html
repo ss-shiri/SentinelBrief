@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SentinelBrief — بولتن دیده‌بان امنیتی و اطلاعاتی</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --tag-bg: #1f2937;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container { max-width: 920px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 1.35rem; letter-spacing: 0.2px; }
+    .subtitle { color: var(--muted); font-size: 0.85rem; }
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    select, input {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    select:focus, input:focus { border-color: var(--accent); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .tag {
+      background: var(--tag-bg);
+      color: var(--accent);
+      border: 1px solid rgba(88, 166, 255, 0.25);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-weight: 600;
+    }
+    .title-fa { font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; }
+    .title-en { font-size: 0.9rem; color: var(--muted); direction: ltr; text-align: left; margin-bottom: 8px; }
+    .summary-fa { font-size: 0.93rem; color: #d0d7de; margin-bottom: 10px; }
+    .footer-link {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .footer-link:hover { text-decoration: underline; }
+    .empty { text-align: center; color: var(--muted); padding: 40px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>SentinelBrief</h1>
+        <div class="subtitle">پایش ۶ نوبته اخبار امنیتی، سایبری و ژئوپلیتیک (دوزبانه EN / FA)</div>
+      </div>
+      <div class="subtitle" id="count-label">در حال بارگذاری...</div>
+    </header>
+
+    <div class="controls">
+      <select id="filter-source">
+        <option value="">همه منابع (All Sources)</option>
+      </select>
+      <select id="filter-country">
+        <option value="">همه کشورها (All Countries)</option>
+      </select>
+      <select id="lang-mode">
+        <option value="both">دوزبانه (FA + EN)</option>
+        <option value="fa">فقط فارسی (FA)</option>
+        <option value="en">فقط انگلیسی (EN)</option>
+      </select>
+      <input id="search-box" type="search" placeholder="جستجو در تیتر یا خلاصه..." />
+    </div>
+
+    <div id="feed"></div>
+  </div>
+
+  <script>
+    let allItems = [];
+
+    const elFeed = document.getElementById("feed");
+    const elSource = document.getElementById("filter-source");
+    const elCountry = document.getElementById("filter-country");
+    const elLang = document.getElementById("lang-mode");
+    const elSearch = document.getElementById("search-box");
+    const elCount = document.getElementById("count-label");
+
+    function populateFilters(items) {
+      const sources = [...new Set(items.map(i => i.source).filter(Boolean))].sort();
+      const countries = [...new Set(items.map(i => i.country).filter(Boolean))].sort();
+
+      sources.forEach(s => {
+        const opt = document.createElement("option");
+        opt.value = s;
+        opt.textContent = s;
+        elSource.appendChild(opt);
+      });
+
+      countries.forEach(c => {
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        elCountry.appendChild(opt);
+      });
+    }
+
+    function render() {
+      const srcVal = elSource.value;
+      const cntVal = elCountry.value;
+      const langVal = elLang.value;
+      const q = elSearch.value.trim().toLowerCase();
+
+      const filtered = allItems.filter(item => {
+        if (srcVal && item.source !== srcVal) return false;
+        if (cntVal && item.country !== cntVal) return false;
+        if (q) {
+          const hay = `${item.title_fa} ${item.title_en} ${item.summary_fa} ${item.summary_en} ${item.source} ${item.country}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      elCount.textContent = `${filtered.length} گزارش`;
+
+      if (!filtered.length) {
+        elFeed.innerHTML = `<div class="empty">موردی با این فیلترها یافت نشد.</div>`;
+        return;
+      }
+
+      elFeed.innerHTML = filtered.map(item => {
+        const showFa = langVal === "both" || langVal === "fa";
+        const showEn = langVal === "both" || langVal === "en";
+
+        return `
+          <article class="card">
+            <div class="meta">
+              <span class="tag">${item.source}</span>
+              <span class="tag">${item.country}</span>
+              <span>${item.published_at || ""}</span>
+            </div>
+            ${showFa ? `<div class="title-fa">${item.title_fa}</div>` : ""}
+            ${showEn ? `<div class="title-en">${item.title_en}</div>` : ""}
+            ${showFa && item.summary_fa ? `<p class="summary-fa">${item.summary_fa}</p>` : ""}
+            <a class="footer-link" href="${item.link}" target="_blank" rel="noopener noreferrer">منبع اصلی ↗</a>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      try {
+        const res = await fetch("./data/news.json?t=" + Date.now());
+        allItems = await res.json();
+        populateFilters(allItems);
+        render();
+      } catch (e) {
+        elFeed.innerHTML = `<div class="empty">هنوز داده‌ای در data/news.json ثبت نشده است.</div>`;
+        elCount.textContent = "0 گزارش";
+      }
+    }
+
+    [elSource, elCountry, elLang, elSearch].forEach(el => {
+      el.addEventListener("input", render);
+      el.addEventListener("change", render);
+    });
+
+    init();
+  </script>
+</body>
+</html>
