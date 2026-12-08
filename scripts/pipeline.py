@@ -16,16 +16,17 @@ NEWS_FILE = DATA_DIR / "news.json"
 SEEN_FILE = DATA_DIR / "seen_ids.json"
 
 SOURCES = [
-    {"name": "CISA", "country": "US", "url": "https://www.cisa.gov/news.xml"},
-    {"name": "The Record", "country": "US", "url": "https://therecord.media/feed"},
-    {"name": "Bellingcat", "country": "Global", "url": "https://www.bellingcat.com/feed/"},
-    {"name": "NCSC UK", "country": "UK", "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"},
-    {"name": "Microsoft Security", "country": "US", "url": "https://www.microsoft.com/en-us/security/blog/feed/"},
-    {"name": "Unit 42", "country": "US", "url": "https://unit42.paloaltonetworks.com/feed/"},
-    {"name": "Cisco Talos", "country": "US", "url": "https://blog.talosintelligence.com/rss/"},
-    {"name": "Securelist", "country": "RU", "url": "https://securelist.com/feed/"},
-    {"name": "Lawfare", "country": "US", "url": "https://www.lawfaremedia.org/rss.xml"},
-    {"name": "RFE/RL", "country": "Global", "url": "https://www.rferl.org/api/zrqiteuuir"},
+    {"name": "CISA", "country": "US", "url": "[https://www.cisa.gov/news.xml](https://www.cisa.gov/news.xml)"},
+    {"name": "The Record", "country": "US", "url": "[https://therecord.media/feed](https://therecord.media/feed)"},
+    {"name": "The Hacker News", "country": "Global", "url": "[https://feeds.feedburner.com/TheHackersNews](https://feeds.feedburner.com/TheHackersNews)"},
+    {"name": "BleepingComputer", "country": "US", "url": "[https://www.bleepingcomputer.com/feed/](https://www.bleepingcomputer.com/feed/)"},
+    {"name": "Bellingcat", "country": "Global", "url": "[https://www.bellingcat.com/feed/](https://www.bellingcat.com/feed/)"},
+    {"name": "NCSC UK", "country": "UK", "url": "[https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml](https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml)"},
+    {"name": "Microsoft Security", "country": "US", "url": "[https://www.microsoft.com/en-us/security/blog/feed/](https://www.microsoft.com/en-us/security/blog/feed/)"},
+    {"name": "Unit 42", "country": "US", "url": "[https://unit42.paloaltonetworks.com/feed/](https://unit42.paloaltonetworks.com/feed/)"},
+    {"name": "Cisco Talos", "country": "US", "url": "[https://blog.talosintelligence.com/rss/](https://blog.talosintelligence.com/rss/)"},
+    {"name": "Securelist", "country": "RU", "url": "[https://securelist.com/feed/](https://securelist.com/feed/)"},
+    {"name": "Lawfare", "country": "US", "url": "[https://www.lawfaremedia.org/rss.xml](https://www.lawfaremedia.org/rss.xml)"},
 ]
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
@@ -105,6 +106,13 @@ def format_published_date(entry: dict) -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
 
+def strip_json_fence(raw_text: str) -> str:
+    text = (raw_text or "").strip()
+    text = re.sub(r"^```(?:json)?\s*", "", text, flags=re.IGNORECASE)
+    text = re.sub(r"\s*```$", "", text)
+    return text.strip()
+
+
 def enrich_with_gemini(title_en: str, summary_en: str, default_country: str) -> dict:
     fallback = {
         "title_fa": title_en,
@@ -126,7 +134,7 @@ def enrich_with_gemini(title_en: str, summary_en: str, default_country: str) -> 
     )
 
     endpoint = (
-        "https://generativelanguage.googleapis.com/v1beta/models/"
+        "[https://generativelanguage.googleapis.com/v1beta/models/](https://generativelanguage.googleapis.com/v1beta/models/)"
         f"gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
     )
     body = {
@@ -139,7 +147,7 @@ def enrich_with_gemini(title_en: str, summary_en: str, default_country: str) -> 
         resp.raise_for_status()
         data = resp.json()
         text_out = data["candidates"][0]["content"]["parts"][0]["text"]
-        parsed = json.loads(text_out)
+        parsed = json.loads(strip_json_fence(text_out))
         return {
             "title_fa": str(parsed.get("title_fa") or title_en).strip(),
             "summary_fa": str(parsed.get("summary_fa") or fallback["summary_fa"]).strip(),
@@ -170,7 +178,7 @@ def send_to_telegram(item: dict) -> bool:
         f"🔗 <a href=\"{link_esc}\">مشاهده منبع اصلی</a>"
     )
 
-    url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
+    url = f"[https://api.telegram.org/bot](https://api.telegram.org/bot){TELEGRAM_BOT_TOKEN}/sendMessage"
     payload = {
         "chat_id": TELEGRAM_CHAT_ID,
         "text": message,
