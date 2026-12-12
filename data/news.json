@@ -1,5 +1,65 @@
 [
   {
+    "id": "e4da18a59f08355e",
+    "published_at": "2026-12-12 11:48 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "title_en": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "summary_fa": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other app",
+    "summary_en": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are a",
+    "body": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their funds, while their recovery phrases are unaffected. The company said it had found about 1 BTC in transactions \"consistent with potential exploitation\" and that the figure could change. Two outside firms are more significant, and one says hundreds of Taproot addresses have been emptied since a researcher's public warning earlier this week. The blockchain does not show which device signed a transaction, so their counts are based on withdrawal patterns and reports from some owners.",
+    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+  },
+  {
+    "id": "4b2e4e23f4e45bda",
+    "published_at": "2026-12-12 10:53 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "title_en": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "summary_fa": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the ",
+    "summary_en": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to ",
+    "body": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for its return. The service was previously known as Terraform Cloud . The company suspended it to contain the unauthorized activity and is hardening security before bringing the service back. When it disclosed the access, the company said it would notify any clients if it found an impact on them or their data. Yesterday's update to its security bulletin is the first to report that customers were affected.",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+  },
+  {
+    "id": "0dc51db3dbaac71f",
+    "published_at": "2026-12-12 10:10 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "title_en": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "summary_fa": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server comp",
+    "summary_en": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the search",
+    "body": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the searches succeeded. \"Microsoft Threat Intelligence analysts directly observed the use of ARTEX, an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks,\" the company said in its analysis. CVE-2026-142748 , known as NemesIIS , allows anyone who can access an IIS server running classic ASP.NET on the .NET Framework to execute code with the web application's permissions via a single web request.",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+  },
+  {
+    "id": "1c2a17e5e06ae3f2",
+    "published_at": "2026-12-12 09:44 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "title_en": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "summary_fa": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators,",
+    "summary_en": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after in",
+    "body": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat intelligence team tracks the operators as Storm-2453 , a cluster it \"assesses with moderate confidence is a sub-cluster of Secret Blizzard,\" its name for the group other researchers call Turla. The operators can send a block of code to run once, or have the backdoor compile it into a module that stays in memory for reuse. Other commands change a module's polling interval, add or remove command-server settings, stop execution, or remove the implant and its traces from the machine.",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+  },
+  {
+    "id": "761d44bcc14a988d",
+    "published_at": "2026-12-12 03:20 UTC",
+    "source": "Microsoft Security",
+    "country": "US",
+    "title_fa": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "title_en": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "summary_fa": "Research December 11 6 min read Beyond patching: Protecting your business against AI-enabled attacks like ARTEX By Ron Pessner , view all posts by this author , Corporate Vice President Listen to this post / 1x Share Link copied to clipboard! Tags ARTEX CVE-2026-105519 CVE-2026-1",
+    "summary_en": "Research December 11 6 min read Beyond patching: Protecting your business against AI-enabled attacks like ARTEX By Ron Pessner , view all posts by this author , Corporate Vice President Listen to this post / 1x Share Link copied to clipboard! Tags ARTEX CVE-2026-105519 CVE-2026-142748 Vulnerability Threats intelligence",
+    "body": "Research December 11 6 min read Beyond patching: Protecting your business against AI-enabled attacks like ARTEX By Ron Pessner , view all posts by this author , Corporate Vice President Listen to this post / 1x Share Link copied to clipboard! Tags ARTEX CVE-2026-105519 CVE-2026-142748 Vulnerability Threats intelligence AI threats Cyberattacker tech We’re now seeing that trend aimed at a specific, urgent target. Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP.NET, and we are tracking active exploitation of a separate critical vulnerability in Internet Information Services (IIS). Security updates are available for both vulnerabilities, but patching alone may not be enough. Attackers who obtain security keys and credentials could retain access even after updates are applied. Below we explain what",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+  },
+  {
     "id": "5a404915f5a98c63",
     "published_at": "2026-12-11 21:22 UTC",
     "source": "The Record",
