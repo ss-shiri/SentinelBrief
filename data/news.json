@@ -1,5 +1,29 @@
 [
   {
+    "id": "06b02e7a966d8275",
+    "published_at": "2026-12-13 06:14 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "title_en": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "summary_fa": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexi",
+    "summary_en": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly Storm",
+    "body": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland, Daggerfly, and Evasive Panda. Although it was first publicly documented in 2020, the threat actor is assessed to be operational since at least 2012, specifically focusing on individuals, government, and NGO entities in Asia, and Africa, including China, Tibet, Hong Kong, Macao, Myanmar, the Philippines, Taiwan, Vietnam, India, and Malaysia. In one of the campaigns, StormBamboo is said to have sent the emails from a compromised email account belonging to the Bagmati Provincial Government in Nepal in an attempt to",
+    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+  },
+  {
+    "id": "1177259d09068bdc",
+    "published_at": "2026-12-11 18:38 UTC",
+    "source": "Unit 42",
+    "country": "US",
+    "title_fa": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+    "title_en": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+    "summary_fa": "We observed CVE-2026-142748 exploited by an attacker to deploy ransomware to a vulnerable Exchange server. The file extension .sorry file and ransom note match the Sorry ransomware family, which emerged in 2026. Microsoft disclosed and provided patches for CVE-2026-142748 (aka Ne",
+    "summary_en": "We observed CVE-2026-142748 exploited by an attacker to deploy ransomware to a vulnerable Exchange server. The file extension .sorry file and ransom note match the Sorry ransomware family, which emerged in 2026. Microsoft disclosed and provided patches for CVE-2026-142748 (aka NemesIIS) and CVE-2026-145705 (aka IIS2Ble",
+    "body": "We observed CVE-2026-142748 exploited by an attacker to deploy ransomware to a vulnerable Exchange server. The file extension .sorry file and ransom note match the Sorry ransomware family, which emerged in 2026. Microsoft disclosed and provided patches for CVE-2026-142748 (aka NemesIIS) and CVE-2026-145705 (aka IIS2Bleed) on Dec. 8, 2026. On Dec. 10, 2026, in an out-of-band Internet Information Services (IIS) security update, Microsoft also disclosed CVE-2026-105519, an additional unauthenticated access restriction bypass vulnerability in IIS that can faci Unit 42 observed rapid and extensive exploitation of NemesIIS in the days following the Microsoft disclosure. Microsoft has confirmed active exploitation of CVE-2026-142748 and CVE-2026-105519. Palo Alto Networks recommends immediate patching of all three vulnerabilities in accordance with vendor guidance. We further recommend the sync",
+    "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+  },
+  {
     "id": "e4da18a59f08355e",
     "published_at": "2026-12-12 11:48 UTC",
     "source": "The Hacker News",
