@@ -1,5 +1,65 @@
 [
   {
+    "id": "f4f5ff91e863e3a2",
+    "published_at": "2026-12-15 19:31 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "Chinese national charged for providing internet services to Myanmar scam compounds",
+    "title_en": "Chinese national charged for providing internet services to Myanmar scam compounds",
+    "summary_fa": "The Justice Department unsealed charges against a Chinese national accused of providing internet infrastructure to the Tai Chang scam compound in Myanmar. Prosecutors accused Wu Huagang of running Laos Mobile — a company that offered internet access and proxy services to the noto",
+    "summary_en": "The Justice Department unsealed charges against a Chinese national accused of providing internet infrastructure to the Tai Chang scam compound in Myanmar. Prosecutors accused Wu Huagang of running Laos Mobile — a company that offered internet access and proxy services to the notorious scam centers located near Myawaddy",
+    "body": "The Justice Department unsealed charges against a Chinese national accused of providing internet infrastructure to the Tai Chang scam compound in Myanmar. Prosecutors accused Wu Huagang of running Laos Mobile — a company that offered internet access and proxy services to the notorious scam centers located near Myawaddy in Myanmar’s Karen State. Laos Mobile allegedly linked telecommunications infrastructure from Thailand into the compounds on the Myanmar border and leased proxy services from U.S.-based providers. The proxy services allowed scammers to conceal their location and make it look like they were contacting victims from their home countries. Court documents said Wu continued supporting the scam compounds even after discovering law enforcement was investigating the centers for human rights abuses and cryptocurrency theft.",
+    "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services"
+  },
+  {
+    "id": "82efbf0cefb06934",
+    "published_at": "2026-12-16 07:14 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "title_en": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "summary_fa": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the at",
+    "summary_en": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and dev",
+    "body": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The incident took place in late March 2026. The Slovak cybersecurity company is tracking the activity under the name Rusty Boots . \"While we could not attribute this activity to any known APT group and despite the fact that we do not typically see Iran-aligned groups targeting pre-OS boot stages, the form and function of the wiper and targeting do align with the malware development capabilities of Iran-aligned groups,\" ESET researcher Martin Smolár said in a report shared with \"Moreover, the imagery and wor",
+    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+  },
+  {
+    "id": "2f899ca787d7066c",
+    "published_at": "2026-12-16 06:26 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "title_en": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "summary_fa": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint , the security firm that discove",
+    "summary_en": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint , the security firm that discovered it, calls it \"Oracle24Shell \". It li",
+    "body": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint , the security firm that discovered it, calls it \"Oracle24Shell \". It lives in XML DB, a built-in part of the database that handles web requests and reads the login a caller sends before checking it, which is why no login is required to reach the flaw. The affected versions, under the identifier CVE-2026-127507 , are 19.3 to 19.32, 21.3 to 21.24, and 23.4.0 to 23.26.3. The fixed releases, the firm says, are 19.33 or later and 23.26.4 or later, with 21c covered by the update the vendor shipped yesterday.",
+    "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+  },
+  {
+    "id": "45b06b4707dd102a",
+    "published_at": "2026-12-16 05:46 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "title_en": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "summary_fa": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities ( KEV ) catalog, citing evidence of active exploitation. The addition of CVE-2026",
+    "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities ( KEV ) catalog, citing evidence of active exploitation. The addition of CVE-2026-123903 to the KEV catalog comes after H",
+    "body": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities ( KEV ) catalog, citing evidence of active exploitation. The addition of CVE-2026-123903 to the KEV catalog comes after Hive Pro revealed last week that it observed an unattributed artificial intelligence (AI)-assisted threat actor weaponizing the flaw five days after public disclosure to target an unpatched, internet-facing vCenter Server 8.0.0 appliance located in Japan. \"Using a public proof-of-concept, the actor gained unauthenticated administrator rights over the vCenter Single Sign-On directory of an internet-facing, unpatched vCenter appliance in under a second,\" Hive Pro said . \"Within 69 seconds it planted a persistent rogue administrator, dumped the entire SSO directory and extracte",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+  },
+  {
+    "id": "0dd01606c2a1b9c5",
+    "published_at": "2026-12-15 19:15 UTC",
+    "source": "Microsoft Security",
+    "country": "US",
+    "title_fa": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+    "title_en": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+    "summary_fa": "News December 15 5 min read Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 By Ran Rosin , view all posts by this author , Principal Product Manager, Microsoft Listen to this post / 1x Share Link copied to clipboard! Content types Ne",
+    "summary_en": "News December 15 5 min read Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 By Ran Rosin , view all posts by this author , Principal Product Manager, Microsoft Listen to this post / 1x Share Link copied to clipboard! Content types News Products and services Microsoft Defen",
+    "body": "News December 15 5 min read Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 By Ran Rosin , view all posts by this author , Principal Product Manager, Microsoft Listen to this post / 1x Share Link copied to clipboard! Content types News Products and services Microsoft Defender Microsoft Entra Microsoft  That is the challenge KuppingerCole Analysts examines in its new report, KuppingerCole Analysts Leadership Compass AI-SPM 2026 . Within this market, KuppingerCole Analysts names Microsoft a Leader across all four of its Leadership categories: Overall, Product, Innovation, and Market. In the report, the author Mike Small writes: Microsoft earns Overall Leadership through broad AI-SPM functionality combined with distinctive use of its security, identity, data, endpoint, development, and cloud intelligence to discover AI environments and correlat",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/"
+  },
+  {
     "id": "a264cc772acd72f0",
     "published_at": "2026-12-15 18:26 UTC",
     "source": "The Record",
