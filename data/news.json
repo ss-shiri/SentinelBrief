@@ -1,5 +1,41 @@
 [
   {
+    "id": "e66b51f43df46382",
+    "published_at": "2026-12-16 21:00 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "Warner plans AI focus as Senate Intel Committee chair",
+    "title_en": "Warner plans AI focus as Senate Intel Committee chair",
+    "summary_fa": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia. “I want to reimagin",
+    "summary_en": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia. “I want to reimagine what the [intelligence community] ough",
+    "body": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia. “I want to reimagine what the [intelligence community] ought to look like going forward, which for me is AI, AI, AI,” Virginia Democrat Mark Warner told reporters in his Senate office shortly before he was formally reappointed to lead the intelligence panel. “If we don't get AI safety right, everything else will become vulnerable,” he added, noting that recent waves of AI-enabled cyberattacks and threats to the encryption that undergirds the internet means “we need to be more transparent with the public and everyone else to to make sure folks realize, in some areas, the imminence of this threat.” To that end, Warner will start a 60",
+    "link": "https://therecord.media/warner-senate-intelligence-ai"
+  },
+  {
+    "id": "a15e0583070021b2",
+    "published_at": "2026-12-16 20:52 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+    "title_en": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+    "summary_fa": "Ransomware gangs are increasingly exploiting a critical vulnerability in Microsoft’s web server software, with researchers documenting one attack in which hackers went from initial intrusion to deployment in just 57 seconds. The findings come from a report published this week fro",
+    "summary_en": "Ransomware gangs are increasingly exploiting a critical vulnerability in Microsoft’s web server software, with researchers documenting one attack in which hackers went from initial intrusion to deployment in just 57 seconds. The findings come from a report published this week from cybersecurity firm ThreatDown that exa",
+    "body": "Ransomware gangs are increasingly exploiting a critical vulnerability in Microsoft’s web server software, with researchers documenting one attack in which hackers went from initial intrusion to deployment in just 57 seconds. The findings come from a report published this week from cybersecurity firm ThreatDown that examined how Weaxor ransomware actors are exploiting the bug known colloquially as NemesIIS. Researchers at cybersecurity firm Sophos also reported Weaxor ransomware actors exploiting the bug — tracked as CVE-2026-142748 — with one software company having sy The federal cybersecurity agency and several cybersecurity firms are now warning that ransomware gangs are widely targeting systems vulnerable to NemesIIS, which affects Microsoft’s web server software for Windows known as Internet Information Services (IIS). The bug is one of the first widely exploitable vulnerabilities t",
+    "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
+  },
+  {
+    "id": "aac96658c6d76a41",
+    "published_at": "2026-12-16 23:00 UTC",
+    "source": "Unit 42",
+    "country": "US",
+    "title_fa": "The Future of OAuth Threats",
+    "title_en": "The Future of OAuth Threats",
+    "summary_fa": "AI agents that act on Open Authorization (OAuth) tokens create a new attack vector where one compromised agent token can cascade across every service in a connected identity graph. As we discussed in our previous post , OAuth attacks are a growing area of interest for adversaries",
+    "summary_en": "AI agents that act on Open Authorization (OAuth) tokens create a new attack vector where one compromised agent token can cascade across every service in a connected identity graph. As we discussed in our previous post , OAuth attacks are a growing area of interest for adversaries, as OAuth-based phishing bypasses login",
+    "body": "AI agents that act on Open Authorization (OAuth) tokens create a new attack vector where one compromised agent token can cascade across every service in a connected identity graph. As we discussed in our previous post , OAuth attacks are a growing area of interest for adversaries, as OAuth-based phishing bypasses login credential authentication entirely. Because OAuth attacks occur at the authorization layer after user authentication, stolen access and refresh tokens bypass multi-factor authentication (MFA) while also survivi OAuth was designed around delegated capability (e.g., “Is this app allowed to do this?”), not verified intent (e.g., “Did a human actually ask for this right now?”). Its security tokens represented a point-in-time authorization grant, using scopes to define coarse-grained privilege boundaries. Historically, this distinction mattered less because hu When authorizatio",
+    "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
+  },
+  {
     "id": "ad93c4b8cfb504cb",
     "published_at": "2026-12-16 20:43 UTC",
     "source": "The Record",
