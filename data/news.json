@@ -1,5 +1,29 @@
 [
   {
+    "id": "abe3df40f75563ed",
+    "published_at": "2026-12-17 19:48 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "title_en": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "summary_fa": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The",
+    "summary_en": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday an",
+    "body": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart their services. Node.js 22 and 24 are not affected. The flaw, tracked as CVE-2026-143945 , is a memory corruption bug in V8, the engine that runs JavaScript inside Node.js. That puts it in the runtime itself, not in an npm package or in an application's own code.",
+    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+  },
+  {
+    "id": "0c72cf72f2e92cc5",
+    "published_at": "2026-12-17 21:07 UTC",
+    "source": "Microsoft Security",
+    "country": "US",
+    "title_fa": "How Project Hyenas found a missing reference in ksmbd",
+    "title_en": "How Project Hyenas found a missing reference in ksmbd",
+    "summary_fa": "Research December 17 5 min read How Project Hyenas found a missing reference in ksmbd By FORGE Lab , view all posts by this author Listen to this post / 1x Share Link copied to clipboard! Tags Frontier AI models Vulnerability Threats intelligence AI threats Content types Research",
+    "summary_en": "Research December 17 5 min read How Project Hyenas found a missing reference in ksmbd By FORGE Lab , view all posts by this author Listen to this post / 1x Share Link copied to clipboard! Tags Frontier AI models Vulnerability Threats intelligence AI threats Content types Research Products and services Microsoft Percept",
+    "body": "Research December 17 5 min read How Project Hyenas found a missing reference in ksmbd By FORGE Lab , view all posts by this author Listen to this post / 1x Share Link copied to clipboard! Tags Frontier AI models Vulnerability Threats intelligence AI threats Content types Research Products and services Microsoft Perception Topics Actionable threat i The race sounds simple in hindsight. During the audit, two questions were still open. Did the caller hold a reference through another path? Would logoff wait for the caller to finish? We investigated both with Project Hyenas, our code scanner and a research prototype of MDASH . This case study focuses on the research workflow. For deeper analysis,  SMB calls the connection between a session and a file share a tree connection . ksmbd gives each tree an ID and stores it in the session’s XArray, a kernel table indexed by that ID. A tree enters th",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+  },
+  {
     "id": "7a3e2669e6c1b2ec",
     "published_at": "2026-12-17 19:33 UTC",
     "source": "The Record",
