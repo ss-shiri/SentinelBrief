@@ -1,5 +1,77 @@
 [
   {
+    "id": "6c3f78ad238a8b33",
+    "published_at": "2026-12-22 08:51 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "title_en": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "summary_fa": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd , the web server enabled by default alongside LuCI, the browser interface for",
+    "summary_en": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd , the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default f",
+    "body": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd , the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard settings an attacker needs to be on the router's local network or on another network that is allowed to reach the web interface. The flaw, tracked as GHSA-788h-w5m4-j5xv , is rated 9.8 out of 10 on the CVSS scale, and root access has so far been demonstrated on a single build.",
+    "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+  },
+  {
+    "id": "0def0ae956b81c6f",
+    "published_at": "2026-12-22 07:33 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "title_en": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "summary_fa": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 2",
+    "summary_en": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir ",
+    "body": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two counts of conspiracy and conspiracy to commit wire fraud. El Mainy has also been charged with two counts of aggravated ide El Mainy and Lenoir are accused of participation in a scheme to break into and siphon sensitive data from over 60 companies, including many American companies, between 2020 and 2021. In addition, El Mainy is said to have extorted at least 30 hacking victims between 2023 and 2025, demanding more than $30 million. He was allegedly paid over $6.9 mill The two defendants also alleg",
+    "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+  },
+  {
+    "id": "67c57444bd6a828e",
+    "published_at": "2026-12-22 02:39 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "title_en": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "summary_fa": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when p",
+    "summary_en": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite d",
+    "body": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting folders where SQLite databases are processed during backup. \"Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3,\" the company said.",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+  },
+  {
+    "id": "67e1c52766a2d64b",
+    "published_at": "2026-12-22 02:28 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "title_en": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "summary_fa": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the ",
+    "summary_en": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429 . \"The activity invol",
+    "body": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429 . \"The activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access,\" Microsoft said in an X post. The development comes as Ivanti has taken its cloud-hosted IT Service Management (ITSM) service offline in response to a security incident involving suspicious login activity from Hong Kong, China, and Singapore. As part of its containment process, Ivanti has stopped VPN, BIDS, and Anonymous User service as a proactive measure.",
+    "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+  },
+  {
+    "id": "5bd9680634a01c6d",
+    "published_at": "2026-12-22 02:26 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "title_en": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "summary_fa": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and",
+    "summary_en": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in",
+    "body": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working to restore services as soon as it is safe and appropriate to do so.\" Out of an abundance of caution, the company is asking customers to perform the following actions -",
+    "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+  },
+  {
+    "id": "d7777bdfc7715aba",
+    "published_at": "2026-12-22 02:00 UTC",
+    "source": "Microsoft Security",
+    "country": "US",
+    "title_fa": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "title_en": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "summary_fa": "News December 21 10 min read Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX By Ron Pessner , view all posts by this author , Corporate Vice President Listen to this post / 1x Share Link copied to clipboard! Tags AOF ARTEX Content types News Products an",
+    "summary_en": "News December 21 10 min read Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX By Ron Pessner , view all posts by this author , Corporate Vice President Listen to this post / 1x Share Link copied to clipboard! Tags AOF ARTEX Content types News Products and services Microsoft Defender Topics AI ",
+    "body": "News December 21 10 min read Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX By Ron Pessner , view all posts by this author , Corporate Vice President Listen to this post / 1x Share Link copied to clipboard! Tags AOF ARTEX Content types News Products and services Microsoft Defender Topics AI and agents Agentic offensive f Last week we shared insight into a specific ARTEX attack pattern and guidance for customers . This week, we share new insights into ARTEX-related activity and highlight how new capabilities in Microsoft Perception , alongside existing protections in Microsoft Defender , can help security teams identify exploitable weaknesses, uncover evidence of co Microsoft Threat Intelligence continues to observe both nation-state actors and cybercriminals using ARTEX and other AOFs to accelerate malicious activity. While these actors vary in technical sophi",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/"
+  },
+  {
     "id": "5a57076a384c7dea",
     "published_at": "2026-12-21 21:20 UTC",
     "source": "The Record",
