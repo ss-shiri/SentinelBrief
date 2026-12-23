@@ -1,5 +1,53 @@
 [
   {
+    "id": "85544f21b797e867",
+    "published_at": "2026-12-22 18:51 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+    "title_en": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+    "summary_fa": "Hackers breached a legacy server of Guitar Center and stole payment card information belonging to more than 4.3 million customers that bought items from the company over the last decade. The California-based company filed breach notifications in four states telling victims that i",
+    "summary_en": "Hackers breached a legacy server of Guitar Center and stole payment card information belonging to more than 4.3 million customers that bought items from the company over the last decade. The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commer",
+    "body": "Hackers breached a legacy server of Guitar Center and stole payment card information belonging to more than 4.3 million customers that bought items from the company over the last decade. The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications. By December 5, the musical instrument retailer determined that hackers used an application programming interface (API) key embedded in a legacy cloud application to reach an internal search component. The cybercriminals then exploited a vulnerability in a publicly reachable legacy server to access Guitar Center’s internal e-commerce transaction database before transferring the data out.",
+    "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
+  },
+  {
+    "id": "ef705707fca5be18",
+    "published_at": "2026-12-03 12:00 UTC",
+    "source": "NCSC UK",
+    "country": "UK",
+    "title_fa": "Cryptographic agility: part of your PQC migration",
+    "title_en": "Cryptographic agility: part of your PQC migration",
+    "summary_fa": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance ",
+    "summary_en": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources",
+    "body": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources for individuals and organisations in the UK who have experienced an online scam or cyber attack. Find a range of products & services from NCSC and certified 3rd party suppliers Working with industry, government and academia to support the next generation of researchers, students and cyber security professionals",
+    "link": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
+  },
+  {
+    "id": "fd10c06e1888676d",
+    "published_at": "2026-12-02 12:00 UTC",
+    "source": "NCSC UK",
+    "country": "UK",
+    "title_fa": "Outsourced IT? Make Cyber Essentials easier",
+    "title_en": "Outsourced IT? Make Cyber Essentials easier",
+    "summary_fa": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance ",
+    "summary_en": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources",
+    "body": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources for individuals and organisations in the UK who have experienced an online scam or cyber attack. Find a range of products & services from NCSC and certified 3rd party suppliers Working with industry, government and academia to support the next generation of researchers, students and cyber security professionals",
+    "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier"
+  },
+  {
+    "id": "529734e81f7e9485",
+    "published_at": "2026-12-22 23:00 UTC",
+    "source": "Unit 42",
+    "country": "US",
+    "title_fa": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+    "title_en": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+    "summary_fa": "With contributions from Zilin Shen, Imtiaz Karim, Elisa Bertino and Zhou Li. The Domain Name System (DNS) Security Extensions (collectively DNSSEC) let a validating resolver check an answer’s signatures and set the authenticated data (AD) bit, which clients rely on. No single doc",
+    "summary_en": "With contributions from Zilin Shen, Imtiaz Karim, Elisa Bertino and Zhou Li. The Domain Name System (DNS) Security Extensions (collectively DNSSEC) let a validating resolver check an answer’s signatures and set the authenticated data (AD) bit, which clients rely on. No single document defines that check. A resolver com",
+    "body": "With contributions from Zilin Shen, Imtiaz Karim, Elisa Bertino and Zhou Li. The Domain Name System (DNS) Security Extensions (collectively DNSSEC) let a validating resolver check an answer’s signatures and set the authenticated data (AD) bit, which clients rely on. No single document defines that check. A resolver combines rules from many Requests for Comments (RFCs), while prior formal models analyzed these RFCs in isolat Our paper, “ Mind the Gap: Cross-RFC Formal Analysis Exposes DNSSEC’s Hidden Vulnerabilities ,” models 10 DNSSEC RFCs together and shows that DNSSEC’s protections can hold within each RFC yet fail where the RFCs meet in the resolver cache. In the main flaw, the registrant of a signed child zone makes vulnerable resolvers return forged answers for n We presented the work to the three groups that can act on it in November 2026 and will continue to present throughout 202",
+    "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
+  },
+  {
     "id": "cb783e5d21a1503f",
     "published_at": "2026-12-22 18:14 UTC",
     "source": "The Record",
@@ -2350,53 +2398,5 @@
     "summary_en": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Galen Reich Galen is an Investigative Technologist at Bellingcat. He uses his expertise in technical R&D to develop new tools, approaches, and visualisations for",
     "body": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Galen Reich Galen is an Investigative Technologist at Bellingcat. He uses his expertise in technical R&D to develop new tools, approaches, and visualisations for investigations. Merel Zoet is the Audience Engagement Producer at Bellingcat, focusing on innovative storytelling for visual investigations. She’s particularly interested in environmental and conflict investigations. December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day.",
     "link": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
-  },
-  {
-    "id": "b36fe699bf59ac5e",
-    "published_at": "2026-11-28 15:04 UTC",
-    "source": "Bellingcat",
-    "country": "Global",
-    "title_fa": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
-    "title_en": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
-    "summary_fa": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Financial Investigations Team Bellingcat's Financial Investigations Team is a group of researchers and volunteers who use",
-    "summary_en": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Financial Investigations Team Bellingcat's Financial Investigations Team is a group of researchers and volunteers who use open sources to investigate corruption,",
-    "body": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Financial Investigations Team Bellingcat's Financial Investigations Team is a group of researchers and volunteers who use open sources to investigate corruption, financial and organised crime This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here . A pilot who died when his plane crashed during a failed drug run in South America last year previously flew a multimillion dollar cocaine shipment to Australia in the same kit aircraft, authorities have said. Bellingcat revealed last September that the deceased pilot, Timothy James Clark, had links to alleged Kinahan cartel associate Oliver Andreas Herrmann , a German national who is facing charges over the importation of 200kg of",
-    "link": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
-  },
-  {
-    "id": "72d32b7e7aedea74",
-    "published_at": "2026-11-05 09:46 UTC",
-    "source": "Bellingcat",
-    "country": "Global",
-    "title_fa": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
-    "title_en": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
-    "summary_fa": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Sebastian Vandermeersch Sebastian is a researcher at Bellingcat, specialising in terrorism and civilian harm in conflict.",
-    "summary_en": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Sebastian Vandermeersch Sebastian is a researcher at Bellingcat, specialising in terrorism and civilian harm in conflict. He has investigated violence and human ",
-    "body": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Sebastian Vandermeersch Sebastian is a researcher at Bellingcat, specialising in terrorism and civilian harm in conflict. He has investigated violence and human rights abuses in the Middle Ea Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published . Become a member and support our work here . In September, CBS News obtained new images of the aftermath of attacks on US bases in the Middle East from active service members. One told the news channel : “This is major damage to our bases that hasn’t been communicated to the American public. “We’re standing there with our eyes closed getting punched in the face,” they added. While reports have detailed how Iran used Russian intelligence , includ",
-    "link": "https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/"
-  },
-  {
-    "id": "c168acd00d8bf867",
-    "published_at": "2026-11-02 16:11 UTC",
-    "source": "Bellingcat",
-    "country": "Global",
-    "title_fa": "Inside the Secretive, Contradictory World of Campaign Ads Funded by AI Super PACs",
-    "title_en": "Inside the Secretive, Contradictory World of Campaign Ads Funded by AI Super PACs",
-    "summary_fa": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Kolina Koltai Kolina Koltai is a senior researcher and trainer at Bellingcat. An expert in how sociotechnical systems inf",
-    "summary_en": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Kolina Koltai Kolina Koltai is a senior researcher and trainer at Bellingcat. An expert in how sociotechnical systems influence the decision making of social gro",
-    "body": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Kolina Koltai Kolina Koltai is a senior researcher and trainer at Bellingcat. An expert in how sociotechnical systems influence the decision making of social groups, she received her PhD from Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published . Become a member and support our work here . An online ad for Ben McAdams, the Democratic candidate for Congress in Utah, emphasised that he could be trusted because he “fought back against MAGA”. In Texas, another ad promoted Republican candidate Chris Gober, calling him a “MAGA warrior”.",
-    "link": "https://www.bellingcat.com/news/2026/11/02/ai-super-pacs-political-advertising/"
-  },
-  {
-    "id": "0bb84103b84238f4",
-    "published_at": "2026-12-08 12:00 UTC",
-    "source": "NCSC UK",
-    "country": "UK",
-    "title_fa": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
-    "title_en": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
-    "summary_fa": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance ",
-    "summary_en": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources",
-    "body": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources for individuals and organisations in the UK who have experienced an online scam or cyber attack. Find a range of products & services from NCSC and certified 3rd party suppliers Working with industry, government and academia to support the next generation of researchers, students and cyber security professionals",
-    "link": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts"
   }
 ]
