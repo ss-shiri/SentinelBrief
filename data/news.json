@@ -1,5 +1,53 @@
 [
   {
+    "id": "2ebbc4fb7374d1c6",
+    "published_at": "2026-12-23 21:25 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+    "title_en": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+    "summary_fa": "Digital payment giant MoneyGram agreed to pay $5 million as part of a settlement with the state of New York over a cyberattack in 2024. New York’s Department of Financial Services said the company violated several cybersecurity regulations before the cyberattack, including a requ",
+    "summary_en": "Digital payment giant MoneyGram agreed to pay $5 million as part of a settlement with the state of New York over a cyberattack in 2024. New York’s Department of Financial Services said the company violated several cybersecurity regulations before the cyberattack, including a requirement for a multi-factor authenticatio",
+    "body": "Digital payment giant MoneyGram agreed to pay $5 million as part of a settlement with the state of New York over a cyberattack in 2024. New York’s Department of Financial Services said the company violated several cybersecurity regulations before the cyberattack, including a requirement for a multi-factor authentication reset procedure, an adequate cybersecurity risk assessment policy and more. Acting Superintendent Kaitlin Asrow added that MoneyGram did not implement its own policy governing the third-party service suppliers that managed its IT help desk. “DFS requires financial service providers to maintain strong safeguards to protect against evolving cybersecurity risks including more sophisticated attempts to access sensitive information systems and consumer data,” said Asrow.",
+    "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement"
+  },
+  {
+    "id": "f1bf469c6c66c16f",
+    "published_at": "2026-12-23 20:00 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+    "title_en": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+    "summary_fa": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents. Mayor John Ewing Jr. and Douglas County Board Chairman Roger Garcia published a statement on Wednesday confirming the city and county have b",
+    "summary_en": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents. Mayor John Ewing Jr. and Douglas County Board Chairman Roger Garcia published a statement on Wednesday confirming the city and county have been facing off against a ransomware gang",
+    "body": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents. Mayor John Ewing Jr. and Douglas County Board Chairman Roger Garcia published a statement on Wednesday confirming the city and county have been facing off against a ransomware gang since the attack emerged on December 13 . The local government is working with the FBI and other law enforcement agencies to recover from the attack but confirmed that data was stolen. A forensic analysis is still being conducted and they did not disclose what data was taken. The city’s government has attempted for weeks to recover from the attack, which took down all government internet and phone networks as well as police department systems.",
+    "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+  },
+  {
+    "id": "43517e8927cabd6e",
+    "published_at": "2026-12-23 19:36 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "title_en": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "summary_fa": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vul",
+    "summary_en": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 20",
+    "body": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all findings and 4.7 for those that are high- and critical-severity. \"Maintainers had patched 25% of all reported issues; of the 12,253 reports (14%) we rated high or critical severity, they'd patched 4,378 (36%),\" Anthropic said . In tandem, the artificial intelligence (AI) company said it shared 1,338 manually validated vulnerabilities between April and early October 2026 as part of its efforts to find and disclose vulnerabilities in open-source software following the release of the Claude Mythos Preview m",
+    "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+  },
+  {
+    "id": "9c16ea5103600c8c",
+    "published_at": "2026-12-23 23:00 UTC",
+    "source": "Unit 42",
+    "country": "US",
+    "title_fa": "2026 Wrapped: Unit 42 Insights Edition",
+    "title_en": "2026 Wrapped: Unit 42 Insights Edition",
+    "summary_fa": "2026 was a defining year for cybersecurity. AI-driven operations accelerated, identity-based attacks intensified and threats expanded across multiple attack surfaces. Due to these trends, security teams faced an increasingly complex threat landscape and workload. Throughout the y",
+    "summary_en": "2026 was a defining year for cybersecurity. AI-driven operations accelerated, identity-based attacks intensified and threats expanded across multiple attack surfaces. Due to these trends, security teams faced an increasingly complex threat landscape and workload. Throughout the year, Unit 42 has observed these shifts. ",
+    "body": "2026 was a defining year for cybersecurity. AI-driven operations accelerated, identity-based attacks intensified and threats expanded across multiple attack surfaces. Due to these trends, security teams faced an increasingly complex threat landscape and workload. Throughout the year, Unit 42 has observed these shifts. As we reflect on 2026 and look ahead to the coming year, we present the 2026 Insights Wrapped. Today we revisit some of the most impactful Insights blogs published by Unit 42 over the past year. The following five publications resonated with our audiences, and we’ll explore why. Each post offers different ways security teams can prepare for the new year ahead. The theme of the year was machine-speed intrusions. Our most popular discussions focused on AI, supply chain, identity and ransomware. Let’s now look at the top five posts that were most popular with our readers.",
+    "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/"
+  },
+  {
     "id": "6e99dccb3f96ec78",
     "published_at": "2026-12-23 16:30 UTC",
     "source": "The Record",
@@ -2350,53 +2398,5 @@
     "summary_en": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch show",
     "body": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need grea AI has already accelerated vulnerability discovery. And scanners repurposed as AI-powered offensive security will keep producing more findings than any team can fix. That volume is exactly what makes them a poor proxy for risk. Exploitable vulnerabilities are often complex, where a misconfigured identity role leads to a management console that leads to a datastore, and no single CVSS score captures that path. Boards will increasingly ask what an attacker can actually reach and expect validated attack paths mapped to MITRE ATT&CK as the answer,",
     "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
-  },
-  {
-    "id": "2a4cc1ce282413c6",
-    "published_at": "2026-12-09 12:00 UTC",
-    "source": "NCSC UK",
-    "country": "UK",
-    "title_fa": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
-    "title_en": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
-    "summary_fa": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance ",
-    "summary_en": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources",
-    "body": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources for individuals and organisations in the UK who have experienced an online scam or cyber attack. Find a range of products & services from NCSC and certified 3rd party suppliers Working with industry, government and academia to support the next generation of researchers, students and cyber security professionals",
-    "link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
-  },
-  {
-    "id": "ddc7843dd24cacbd",
-    "published_at": "2026-12-08 19:31 UTC",
-    "source": "Microsoft Security",
-    "country": "US",
-    "title_fa": "ClickFix campaign targets crypto users with AI coding agent",
-    "title_en": "ClickFix campaign targets crypto users with AI coding agent",
-    "summary_fa": "Research December 8 14 min read ClickFix campaign targets crypto users with AI coding agent By Sagar Patil , view all posts by this author , Ric Robielos , view all posts by this author and Microsoft Security Research , view all posts by this author Listen to this post / 1x Share",
-    "summary_en": "Research December 8 14 min read ClickFix campaign targets crypto users with AI coding agent By Sagar Patil , view all posts by this author , Ric Robielos , view all posts by this author and Microsoft Security Research , view all posts by this author Listen to this post / 1x Share Link copied to clipboard! Tags ClickFix",
-    "body": "Research December 8 14 min read ClickFix campaign targets crypto users with AI coding agent By Sagar Patil , view all posts by this author , Ric Robielos , view all posts by this author and Microsoft Security Research , view all posts by this author Listen to this post / 1x Share Link copied to clipboard! Tags ClickFix Social engineering Threats in The extension can collect browser cookies, screenshots, and inject attacker-supplied JavaScript into web pages. The AI agent component in the attack operates on the local computer running attacker-controlled prompts on the local device on a periodic basis, giving the attacker the ability to run malicious local device operations. Removing the extension alone does not eliminate its persistence mechanism. Complete removal requires deleting the extension, the AI task runner, and the scheduled task, followed by an assessment of whether browser sess",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
-  },
-  {
-    "id": "63cf8ee0eb01e604",
-    "published_at": "2026-12-03 17:00 UTC",
-    "source": "Microsoft Security",
-    "country": "US",
-    "title_fa": "What’s new in Microsoft Security: December 2026",
-    "title_en": "What’s new in Microsoft Security: December 2026",
-    "summary_fa": "News December 3 8 min read What’s new in Microsoft Security: December 2026 By Lindsay Myers , view all posts by this author , Corporate Vice President, Security Marketing Share Link copied to clipboard! Tags In the Loop Microsoft Agent 365 Content types News Products and services",
-    "summary_en": "News December 3 8 min read What’s new in Microsoft Security: December 2026 By Lindsay Myers , view all posts by this author , Corporate Vice President, Security Marketing Share Link copied to clipboard! Tags In the Loop Microsoft Agent 365 Content types News Products and services Microsoft Defender Microsoft Entra Micr",
-    "body": "News December 3 8 min read What’s new in Microsoft Security: December 2026 By Lindsay Myers , view all posts by this author , Corporate Vice President, Security Marketing Share Link copied to clipboard! Tags In the Loop Microsoft Agent 365 Content types News Products and services Microsoft Defender Microsoft Entra Microsoft Intune Topics AI and age Many of the capabilities covered in this edition were introduced at Microsoft Ignite , November 17–20, 2026. This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams—from investigating an incident to managing device compliance and maintaining consistent controls across tenants. Turn more of your alerts into in-depth investigations For supported alert types, the Triage Agent in Microsoft Perception analyzes available signals, proposes a verdict, and provides supporting reasoning for analyst rev",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/"
-  },
-  {
-    "id": "04855eaeb8b6c73a",
-    "published_at": "2026-12-03 02:34 UTC",
-    "source": "Microsoft Security",
-    "country": "US",
-    "title_fa": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-    "title_en": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-    "summary_fa": "Research December 2 16 min read Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor By Parth Jamodkar , view all posts by this author , Sagar Patil , view all posts by this author , Ivan Macalintal , view all posts by this author , Asutosha Panigrahi , view al",
-    "summary_en": "Research December 2 16 min read Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor By Parth Jamodkar , view all posts by this author , Sagar Patil , view all posts by this author , Ivan Macalintal , view all posts by this author , Asutosha Panigrahi , view all posts by this author and Microsoft Sec",
-    "body": "Research December 2 16 min read Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor By Parth Jamodkar , view all posts by this author , Sagar Patil , view all posts by this author , Ivan Macalintal , view all posts by this author , Asutosha Panigrahi , view all posts by this author and Microsoft Security Research , view all post The altered files launch the legitimate application as cover while silently installing DeviceSync, a Python-based remote access trojan (RAT). Microsoft Defender investigations identified persistence and recurring command-and-control (C2) communication, with attackers using the Python RAT for system discovery and searches for AI and machine-learning Organizations should remove affected packages from deployment paths, isolate devices on which the backdoor ran, remove the persistence mechanisms, and investigate the later native payload separately",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
   }
 ]
