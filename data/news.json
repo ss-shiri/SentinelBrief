@@ -1,5 +1,17 @@
 [
   {
+    "id": "19f92e850d28b141",
+    "published_at": "2026-12-24 16:02 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "title_en": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "summary_fa": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said ",
+    "summary_en": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings f",
+    "body": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about the attacks, adding that it is aware of \"targeted exploitation\" of internet-facing servers. \"We have developed fixes for the complex exploit chains found by both Anthropic's security research lab and external security experts,\" PaperCut said. \"We continue to harden our systems by looking at attack paths, adjacencies and perimeters, working in conjunction with external security experts using AI assisted exploration.\" According to PaperCut, Anthropic's security researchers detected suspicious activit",
+    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+  },
+  {
     "id": "1d54c7ac8d477f62",
     "published_at": "2026-12-24 15:00 UTC",
     "source": "The Record",
@@ -2386,17 +2398,5 @@
     "summary_en": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Sec",
     "body": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Security Resources Security Resou Because, and I don’t like to think about this too much, there is a day on the horizon where she won’t send me a calendar anymore. Until then, I will indulge in all the traditions and experiences that shape our relationship until only the memories remain. Now have I, in the (very recent) past, opened door 24 on day one? Of course I have. That’s where they keep the Good Chocolate. When you know what you’re looking for, and how delicious it tastes, it’s a lot easier to skip ahead. And, here, we go… perilous cybersecurity segue ahead… when you’re ",
     "link": "https://blog.talosintelligence.com/the-good-chocolate/"
-  },
-  {
-    "id": "f90c96929b10477e",
-    "published_at": "2026-12-03 11:00 UTC",
-    "source": "Cisco Talos",
-    "country": "US",
-    "title_fa": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
-    "title_en": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
-    "summary_fa": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog ",
-    "summary_en": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Sec",
-    "body": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Security Resources Security Resou The extensive historical logs and files allowed us to reconstruct the UAT-10147’s timeline across each phase of its operations. To analyze this large, open directory C2 infrastructure efficiently, we used LLMs to support the forensic process. We assessed the provenance of 6,360 files and identified more than 200 with strong indications of AI-assist LLMs helped us summarize scripts, link tools to their output logs, and build timelines. Researchers then checked those links against the original evidence. This post focuses on the clearest examples",
-    "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/"
   }
 ]
