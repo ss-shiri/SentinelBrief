@@ -1,5 +1,53 @@
 [
   {
+    "id": "1d54c7ac8d477f62",
+    "published_at": "2026-12-24 15:00 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+    "title_en": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+    "summary_fa": "The Pentagon will recruit private companies to carry out offensive hacks against foreign adversaries, as part of a new cyber strategy it released on Thursday. The Defense Department’s digital blueprint, the latest since 2023, pushes a new policy of “cyber effects as a service” th",
+    "summary_en": "The Pentagon will recruit private companies to carry out offensive hacks against foreign adversaries, as part of a new cyber strategy it released on Thursday. The Defense Department’s digital blueprint, the latest since 2023, pushes a new policy of “cyber effects as a service” that the document claims will empower indu",
+    "body": "The Pentagon will recruit private companies to carry out offensive hacks against foreign adversaries, as part of a new cyber strategy it released on Thursday. The Defense Department’s digital blueprint, the latest since 2023, pushes a new policy of “cyber effects as a service” that the document claims will empower industry to provide “mission-ready outcomes and services” under government oversight. The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states. The White House made cyber offense a top priority in its national cyber strategy released earlier this year, which promised to create “new incentives” for private firms to help it identify and disrupt foreign hackers. In August, President Donald Trump issued a memo paving the way for vette",
+    "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+  },
+  {
+    "id": "c0c722ea77aa8c2f",
+    "published_at": "2026-12-24 16:02 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+    "title_en": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+    "summary_fa": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with Th",
+    "summary_en": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said",
+    "body": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility bills, county property taxes, social security, prison phone credits, ticketing, and a platform behind over 220 furniture stores. The operation has been codenamed PartyLine . Some aspects of the campaign overlap with a recent string of findings from Reflectiz, Report URI , Source Defense , Jscrambler , and Sansec over the past week. The first wave identified so far dates back last month, when Guardio documented a campaign known as PaperCut in which attackers modified a shared checkout form hosted by Pa",
+    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+  },
+  {
+    "id": "f18f72063d8b8868",
+    "published_at": "2026-12-24 14:09 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "title_en": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "summary_fa": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with Th",
+    "summary_en": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said",
+    "body": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility bills, county property taxes, social security, prison phone credits, ticketing, and a platform behind over 220 furniture stores. The operation has been codenamed PartyLine . Some aspects of the campaign overlap with a recent string of findings from Reflectiz, Report URI , Source Defense , Jscrambler , and Sansec over the past week. The first wave identified so far dates back last month, when Guardio documented a campaign known as PaperCut in which attackers modified a shared checkout form hosted by Pa",
+    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+  },
+  {
+    "id": "0e73318a1d8302f3",
+    "published_at": "2026-12-24 14:06 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "title_en": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "summary_fa": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a",
+    "summary_en": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone the",
+    "body": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the weekend shift to the machines. A break-in on Saturday put unwanted code on public display screens. At least one of them picked up a side job mining crypto. Elsewhere, a few thousand devices, including TV boxes, have been busy knocking other people offline. The Australian Securities and Investments Commission (ASIC) has announced that it will suspend access to its online registers, portals, and transactional services from 5 p.m. on December 23, 2026, until 9 a.m. on January 4, 2027, ahead of the Christma",
+    "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+  },
+  {
     "id": "038af6a4b288f380",
     "published_at": "2026-12-24 00:00 UTC",
     "source": "The Record",
@@ -2350,53 +2398,5 @@
     "summary_en": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Sec",
     "body": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Security Resources Security Resou The extensive historical logs and files allowed us to reconstruct the UAT-10147’s timeline across each phase of its operations. To analyze this large, open directory C2 infrastructure efficiently, we used LLMs to support the forensic process. We assessed the provenance of 6,360 files and identified more than 200 with strong indications of AI-assist LLMs helped us summarize scripts, link tools to their output logs, and build timelines. Researchers then checked those links against the original evidence. This post focuses on the clearest examples",
     "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/"
-  },
-  {
-    "id": "5098eb93b9b9009a",
-    "published_at": "2026-12-01 11:00 UTC",
-    "source": "Cisco Talos",
-    "country": "US",
-    "title_fa": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
-    "title_en": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
-    "summary_fa": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog ",
-    "summary_en": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Sec",
-    "body": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Security Resources Security Resou Independent evaluation matters now more than ever. It can assess how well vendor solutions work in representative customer environments, test whether implemented fixes work, and measure how quickly defenses respond to and contain an attack. The accompanying document is a deep dive into existing practices and proposes a future model for continuous independent assurance. It explores how adaptive testing and repeatable evidence can support better security decisions, alongside the research needed to establish what works and what it costs to sustai",
-    "link": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/"
-  },
-  {
-    "id": "eac22f6b726794d5",
-    "published_at": "2026-12-09 21:32 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-    "title_en": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-    "summary_fa": "The Supreme Court on Wednesday ruled that a 1980s-era law protecting video tape renters’ privacy can apply to today’s digital video consumption, a decision that could carry significant implications for targeted advertising and data brokers. The high court unanimously ruled agains",
-    "summary_en": "The Supreme Court on Wednesday ruled that a 1980s-era law protecting video tape renters’ privacy can apply to today’s digital video consumption, a decision that could carry significant implications for targeted advertising and data brokers. The high court unanimously ruled against Paramount Global, whom plaintiff Micha",
-    "body": "The Supreme Court on Wednesday ruled that a 1980s-era law protecting video tape renters’ privacy can apply to today’s digital video consumption, a decision that could carry significant implications for targeted advertising and data brokers. The high court unanimously ruled against Paramount Global, whom plaintiff Michael Salazar sued for using a Meta pixel to track his video-watching habits on news site subsidiary 247Sports.com and share them with the social media giant without consent. The 1988 law in question, known as the Video Privacy Protection Act (VPPA), was enacted after a newspaper exposed failed Supreme Court nominee Robert Bork’s Blockbuster rentals amid his controversial nomination battle. With Congress failing to update the law for the modern age, confusion over how it should be interpreted for today’s technology and viewing habits has been under debate.",
-    "link": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling"
-  },
-  {
-    "id": "3f946042fa61d1fd",
-    "published_at": "2026-12-09 19:51 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-    "title_en": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-    "summary_fa": "Several incident response firms said hackers are targeting a new Microsoft vulnerability that affects a critical framework that supports web application development. Cybersecurity experts raised alarms on Tuesday evening about CVE-2026-142748 — a bug affecting Microsoft’s web ser",
-    "summary_en": "Several incident response firms said hackers are targeting a new Microsoft vulnerability that affects a critical framework that supports web application development. Cybersecurity experts raised alarms on Tuesday evening about CVE-2026-142748 — a bug affecting Microsoft’s web server software for Windows known as Intern",
-    "body": "Several incident response firms said hackers are targeting a new Microsoft vulnerability that affects a critical framework that supports web application development. Cybersecurity experts raised alarms on Tuesday evening about CVE-2026-142748 — a bug affecting Microsoft’s web server software for Windows known as Internet Information Services (IIS). Dubbed “NemesIIS,” the vulnerability carries a severity score of 9.8 and could allow attackers to compromise servers, steal sensitive information or move laterally around a corporate network. A proof-of-concept (PoC) exploit was released and Microsoft published a fix for the bug within its Patch Tuesday release , which had 1,329 vulnerabilities.",
-    "link": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
-  },
-  {
-    "id": "3e6a054dceaaa413",
-    "published_at": "2026-12-09 17:30 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "International Bank of Commerce says hackers stole customer data before extortion threat",
-    "title_en": "International Bank of Commerce says hackers stole customer data before extortion threat",
-    "summary_fa": "The parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident two weeks ago. Texas-based International Bancshares Corporation (IBC) filed a notice with the Securities ",
-    "summary_en": "The parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident two weeks ago. Texas-based International Bancshares Corporation (IBC) filed a notice with the Securities Exchange Commission on Tuesday warning c",
-    "body": "The parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident two weeks ago. Texas-based International Bancshares Corporation (IBC) filed a notice with the Securities Exchange Commission on Tuesday warning customers of the data breach, which was discovered on November 26. “The Company became aware of the Incident after receiving communications from the threat actor claiming to have obtained such customer information and demanding money in exchange for not publicly disclosing it,” IBC said, noting that it contacted federal law enforcement about the attack. “The incident resulted from the threat actor’s sophisticated social engineering tactics involving the impersonation of Company personnel in communications with a Company employee in an attempt to gain unauthorized access to B",
-    "link": "https://therecord.media/texas-bank-cyberattack-ransomware"
   }
 ]
