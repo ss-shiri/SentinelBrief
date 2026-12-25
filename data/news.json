@@ -1,5 +1,65 @@
 [
   {
+    "id": "4e01bb13d04a8860",
+    "published_at": "2026-12-25 10:01 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "title_en": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "summary_fa": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlie",
+    "summary_en": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from",
+    "body": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA compression, libcurl for transport and indirect system calls,\" Gen Digital researcher Alexandru-Cristian Bardaș said in an analysis published this week. BLINDINGCAN, also referred to as AIRDRY aka ZetaNile, is a remote access trojan linked to Lazarus Group in connection with its Operation Dream Job campaigns since at least early 2020. It was first publicly documented by the U.S. Cybersecurity and Infrastructure Security Agency (CISA) in August 2020. Delivered via phishing emails through documents that mas",
+    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+  },
+  {
+    "id": "f0b46c1a541b49c4",
+    "published_at": "2026-12-25 09:15 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "title_en": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "summary_fa": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal , is one of three wa",
+    "summary_en": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal , is one of three ways he found to get past client certifica",
+    "body": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal , is one of three ways he found to get past client certificate authentication in wolfSSL , a TLS library that servers and embedded devices use in place of OpenSSL. Client certificate authentication, often called mutual TLS or mTLS, requires a server to verify every connecting client against a list of trusted certificate issuers. In his tests, each of the three flaws allowed a client who should have failed that check to get through. Two of the flaws were fixed in wolfSSL 5.9.4, dated September 25, and the third in 5.9.6 last week, according to his report. A review by The Hacker News of the project's release notes, changelog, and advi",
+    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+  },
+  {
+    "id": "2eab8ed35eb224e6",
+    "published_at": "2026-12-25 06:53 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "title_en": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "summary_fa": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015 , on Monday ",
+    "summary_en": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015 , on Monday in iOS 27.3.1. The advisory that accompa",
+    "body": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015 , on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the firm's Stefan Esser found the flaw also broke the identity check in AirDrop's TLS handshake, removing the prompt that normally lets a recipient decline a file. Impersonating an owner required proximity, an iPhone with AirDrop enabled, and two records tied to the owner's Apple Account: the account certificate and a signed validation record. The owner's private key was not needed, he said.",
+    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+  },
+  {
+    "id": "b8943a4595bd26fa",
+    "published_at": "2026-12-25 06:09 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "title_en": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "summary_fa": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17 , the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday. The altered listing carried fresh signatur",
+    "summary_en": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17 , the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday. The altered listing carried fresh signatures that verify against the project's mar",
+    "body": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17 , the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday. The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI secrets had been printed into public GitHub logs. Whether the marketplace ever served the altered listing is not established, and the researchers found no Temurin release file changed. The listing kept the official archive name and SHA-256 checksum, so a client that checks the checksum would reject whatever the outside host returned. Adoptium , the Eclipse Foundation project behind Temurin , confirmed the security incident yesterday evening, said it has rotated all affected secrets, and took its down",
+    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+  },
+  {
+    "id": "7e2bc9e4f62158a5",
+    "published_at": "2026-12-25 05:46 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "title_en": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "summary_fa": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google ",
+    "summary_en": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein r",
+    "body": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job scheduler that ensures recurring tasks are executed even if the system is powered off during the scheduled time. \"During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53,\" Schaezlein said. \"This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code.\"",
+    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+  },
+  {
     "id": "19f92e850d28b141",
     "published_at": "2026-12-24 16:02 UTC",
     "source": "The Hacker News",
@@ -2338,65 +2398,5 @@
     "summary_en": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the for",
     "body": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET deserialization payload targeting an Ivanti ITSM decoy honeypot. \"The activity involves an insecure deserialization payload designed to achieve remote code execution,\" Ryan Dewhurst, Previdian founder and CEO, said . \"The payload was designed to execute Windows operating system commands using PowerShell and initiate an outbound HTTP request to an external server. The captured command's purpose is to verify whether remote code execution is possible.\"",
     "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
-  },
-  {
-    "id": "6a10755996f693b9",
-    "published_at": "2026-12-10 06:25 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "title_en": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "summary_fa": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interf",
-    "summary_en": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Te",
-    "body": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network,\" F5 said in a Wednesday advisory. \"This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.\"",
-    "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-  },
-  {
-    "id": "dd5d7be92f4d6d46",
-    "published_at": "2026-12-02 23:00 UTC",
-    "source": "Unit 42",
-    "country": "US",
-    "title_fa": "Perspectives on the Cryptographic Threat Horizon",
-    "title_en": "Perspectives on the Cryptographic Threat Horizon",
-    "summary_fa": "Anthropic’s Nov. 30, 2026 release of four theoretical papers on lattice cryptography, produced using unreleased Claude models, sparked alarm across global markets, boardrooms and security teams. The reaction stemmed from fears that AI had cracked current encryption or weakened th",
-    "summary_en": "Anthropic’s Nov. 30, 2026 release of four theoretical papers on lattice cryptography, produced using unreleased Claude models, sparked alarm across global markets, boardrooms and security teams. The reaction stemmed from fears that AI had cracked current encryption or weakened the new standards designed to protect data",
-    "body": "Anthropic’s Nov. 30, 2026 release of four theoretical papers on lattice cryptography, produced using unreleased Claude models, sparked alarm across global markets, boardrooms and security teams. The reaction stemmed from fears that AI had cracked current encryption or weakened the new standards designed to protect data from future quantum attacks. Some argue organizations should pause post-quantum upgrades until researchers clarify whether Anthropic’s findings truly weaken current standards over time, while others dismiss quantum computing as a distant concern. From a threat intelligence perspective, both assumptions are flawed. Just as Mythos demonstrated how frontier AI can accelerate soft This disclosure exposes a converging trio of risks — agentic cyberthreats, AI-accelerated cryptanalysis and quantum computing — compressing the window for defenders faster than most may realize. Dela",
-    "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
-  },
-  {
-    "id": "15f0af40664a4e55",
-    "published_at": "2026-12-10 00:22 UTC",
-    "source": "Cisco Talos",
-    "country": "US",
-    "title_fa": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-    "title_en": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-    "summary_fa": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog ",
-    "summary_en": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Sec",
-    "body": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Security Resources Security Resou CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed “IIS2Bleed\", is an unauthenticated information disclosure and denial-of-service flaw in HTTP.sys. However, sensitive information disclosed may be used for unauthorized code execution. Microsoft disclosed these vulnerabilities on Dec. 8 th 2026, shortly after publication reports of Proof of Concept (PoC) code had emerged for CVE-2026-142748 (NemesIIS). Reports of active exploitation follo",
-    "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
-  },
-  {
-    "id": "08523a6e347bc704",
-    "published_at": "2026-12-08 21:47 UTC",
-    "source": "Cisco Talos",
-    "country": "US",
-    "title_fa": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-    "title_en": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-    "summary_fa": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog ",
-    "summary_en": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Sec",
-    "body": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Security Resources Security Resou Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild. CVE-2026-145693 in Microsoft Exchange Server is described by Microsoft as follows: Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. It has a CVSS base score of 9.3. Microsoft says a security update is forthcoming; its CVE-2026-139934 is an elevation of privilege vulnerability in Azure API Management. Incorrect auth",
-    "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
-  },
-  {
-    "id": "a1444c2339cd1d65",
-    "published_at": "2026-12-03 19:00 UTC",
-    "source": "Cisco Talos",
-    "country": "US",
-    "title_fa": "The Good Chocolate",
-    "title_en": "The Good Chocolate",
-    "summary_fa": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog ",
-    "summary_en": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Sec",
-    "body": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Security Resources Security Resou Because, and I don’t like to think about this too much, there is a day on the horizon where she won’t send me a calendar anymore. Until then, I will indulge in all the traditions and experiences that shape our relationship until only the memories remain. Now have I, in the (very recent) past, opened door 24 on day one? Of course I have. That’s where they keep the Good Chocolate. When you know what you’re looking for, and how delicious it tastes, it’s a lot easier to skip ahead. And, here, we go… perilous cybersecurity segue ahead… when you’re ",
-    "link": "https://blog.talosintelligence.com/the-good-chocolate/"
   }
 ]
