@@ -1,5 +1,17 @@
 [
   {
+    "id": "0fc0a9ae62ce4882",
+    "published_at": "2026-12-25 22:10 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "title_en": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "summary_fa": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII , took place between July",
+    "summary_en": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII , took place between July and November 2026 and targeted various ",
+    "body": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII , took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance scams, online sextortion, investment fraud, money laundering associated with illegal online gambling, Business Email Compromise (BEC) fraud, and e-commerce Coordinated by INTERPOL, authorities blocked approximately 163,000 bank accounts and froze 50 virtual asset wallets. The seized assets include about $132 million in government-backed currency, $8 million in virtual assets, and $2 million in physical assets such as properties and cars. The fraud and money laundering cases have resulted in hundreds o",
+    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+  },
+  {
     "id": "f3e255eb19fd9996",
     "published_at": "2026-12-25 18:28 UTC",
     "source": "The Hacker News",
@@ -2386,17 +2398,5 @@
     "summary_en": "Britain’s governing Labour Party has taken its digital campaigning and membership tools offline following an unspecified cyber incident. “We are investigating a cyber incident affecting some of our systems and have taken steps to contain it,” a party spokesperson said Wednesday. The party did not describe the nature of",
     "body": "Britain’s governing Labour Party has taken its digital campaigning and membership tools offline following an unspecified cyber incident. “We are investigating a cyber incident affecting some of our systems and have taken steps to contain it,” a party spokesperson said Wednesday. The party did not describe the nature of the incident itself and said Thursday it is still establishing whether any personal information belonging to members and supporters was affected. Labour said it reported the incident to the National Cyber Security Centre (NCSC) and was notifying the Information Commissioner’s Office (ICO), the country’s data protection regulator.",
     "link": "https://therecord.media/uk-labour-party-cyberattack"
-  },
-  {
-    "id": "964fe3480630dc52",
-    "published_at": "2026-12-10 00:00 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
-    "title_en": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
-    "summary_fa": "A suspected Russian-speaking threat actor has been targeting energy producers, defense organizations and government agencies across Central Asia and the Caucasus in a cyberespionage campaign, researchers have found. The group, dubbed Caspian Raven by cybersecurity firm Check Poin",
-    "summary_en": "A suspected Russian-speaking threat actor has been targeting energy producers, defense organizations and government agencies across Central Asia and the Caucasus in a cyberespionage campaign, researchers have found. The group, dubbed Caspian Raven by cybersecurity firm Check Point in a report published Wednesday, has b",
-    "body": "A suspected Russian-speaking threat actor has been targeting energy producers, defense organizations and government agencies across Central Asia and the Caucasus in a cyberespionage campaign, researchers have found. The group, dubbed Caspian Raven by cybersecurity firm Check Point in a report published Wednesday, has been active since at least April, targeting organizations in Armenia, Kazakhstan, Uzbekistan, Turkey, Georgia and Azerbaijan. Researchers also uncovered signs of the hackers probing government and defense networks in South Asia and an internet-connected surveillance camera in Ukraine. Check Point said the group is likely aligned with a state but have not attributed the campaign to a specific government.",
-    "link": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan"
   }
 ]
