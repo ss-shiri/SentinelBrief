@@ -1,5 +1,53 @@
 [
   {
+    "id": "e0465b0efed698e0",
+    "published_at": "2026-12-28 04:34 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "title_en": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "summary_fa": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on th",
+    "summary_en": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have hel",
+    "body": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe, and the content and history of their Vibe sessions. Only sandboxes created on November 3 and 4 and active during the attack could be reached, and nothing shared with Vibe after November 4 is affected. \"We cannot confirm precisely what data was present in each sandbox or what was actually copied,\" the company wrote. As a precaution, it told affected users to revoke and replace any credentials or secrets that may have been stored in an affected sandbox, and to check their accounts for unusual activit",
+    "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+  },
+  {
+    "id": "ecc362395f3886dd",
+    "published_at": "2026-12-28 04:16 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "title_en": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "summary_fa": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw ov",
+    "summary_en": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories ",
+    "body": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as CVE-2026-149118 , affects versions 5.14.0 through 5.19.12 and 6.0.0 through 6.4.0. The project rates it critical, and the CVE record carries no CVSS score yet. A crafted connection request can make the broker load configuration the attacker controls, and the broker processes that request before it checks who is connecting. Passwords and access rules do not stop an attack, and any resulting code would run with the privileges of the broker process.",
+    "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+  },
+  {
+    "id": "0b8c5624baac0393",
+    "published_at": "2026-12-28 03:49 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "title_en": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "summary_fa": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that manag",
+    "summary_en": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams",
+    "body": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can store credentials for accessing customers' systems. Halo Service Solution s, the company behind the product, took all of its hosted instances offline yesterday at 22:37 UTC as a precaution and kept them down overnight while it patched the original flaw and worked through further vulnerabilities it has since confirmed. No attacks had been reported as of the latest checks, which cover the vendor's own firewall logs and one security firm's customer telemetry rather than self-hosted servers at large.",
+    "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+  },
+  {
+    "id": "283b1db7e86dac65",
+    "published_at": "2026-12-28 03:04 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "title_en": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "summary_fa": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, ",
+    "summary_en": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixe",
+    "body": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the CVSS scale, affects every Vim version before 9.2.1608 when the editor runs in a terminal on a Unix-like system. Vim's graphical version is not affected. Modelines are lines inside a text file that tell Vim how to display or edit that file, and the editor reads them by default for every user except root. The attack also needs a terminal that answers a query Vim sends automatically, and a victim who does nothing more than open the file.",
+    "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+  },
+  {
     "id": "f26e2cbdbce187f1",
     "published_at": "2026-12-26 08:47 UTC",
     "source": "The Hacker News",
@@ -2350,53 +2398,5 @@
     "summary_en": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vu",
     "body": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests,\" Fortinet said . Fortinet said the vulnerability has been exploited in the wild, with the attacks originating from the following IP addresses -",
     "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
-  },
-  {
-    "id": "347d0050b97135e8",
-    "published_at": "2026-12-10 20:37 UTC",
-    "source": "Microsoft Security",
-    "country": "US",
-    "title_fa": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-    "title_en": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-    "summary_fa": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Mi",
-    "summary_en": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog .",
-    "body": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog .",
-    "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424"
-  },
-  {
-    "id": "d59ef17bb7d90b4d",
-    "published_at": "2026-12-11 01:30 UTC",
-    "source": "Cisco Talos",
-    "country": "US",
-    "title_fa": "Microsoft Releases Update to Address CVE-2026-105519",
-    "title_en": "Microsoft Releases Update to Address CVE-2026-105519",
-    "summary_fa": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog ",
-    "summary_en": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Sec",
-    "body": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Security Resources Security Resou CVE-2026-105519 (CVSS 3.1 score of 8.1) is a critical RCE vulnerability that affects Microsoft IIS. This an improper resolution of path equivalence vulnerability in Microsoft IIS. An unauthenticated attacker can exploit this vulnerability by sending a specially crafted network request to an affected IIS application. Notably, the complexity is high  Microsoft has also provided some additional guidance and mitigations for this vulnerability. The following SNORT® SIDs cover these vulnerabilities:",
-    "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/"
-  },
-  {
-    "id": "1641495d3765c5b8",
-    "published_at": "2026-12-10 19:00 UTC",
-    "source": "Cisco Talos",
-    "country": "US",
-    "title_fa": "Planning for the holidays, and your next cybersecurity event",
-    "title_en": "Planning for the holidays, and your next cybersecurity event",
-    "summary_fa": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog ",
-    "summary_en": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Sec",
-    "body": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Security Resources Security Resou In cybersecurity, staying organized, making your lists, and checking them as many times as you like may save you some peace of mind and prepare you for the next “thing” you need to respond to. You may be explaining a new vulnerability, debunking a myth or incorrect information, responding to a question about your ability to detect the newest attack With the recent drop of over 1,300 new vulnerabilities from Microsoft, I expect it will continue to be just as busy as it has been for the past three months or more. Give yourself and your teams cre",
-    "link": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/"
-  },
-  {
-    "id": "59dd3f1bfa3b70c1",
-    "published_at": "2026-12-10 13:30 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "GCHQ’s recruitment problem is getting worse, watchdog figures show",
-    "title_en": "GCHQ’s recruitment problem is getting worse, watchdog figures show",
-    "summary_fa": "Britain’s cyber and signals intelligence agency GCHQ recruited fewer than half the people it aimed to hire in the financial year ending March 2025, according to figures published this week by the country’s intelligence oversight committee. The agency hired 448 people against an i",
-    "summary_en": "Britain’s cyber and signals intelligence agency GCHQ recruited fewer than half the people it aimed to hire in the financial year ending March 2025, according to figures published this week by the country’s intelligence oversight committee. The agency hired 448 people against an initial target of 1,100 according to the ",
-    "body": "Britain’s cyber and signals intelligence agency GCHQ recruited fewer than half the people it aimed to hire in the financial year ending March 2025, according to figures published this week by the country’s intelligence oversight committee. The agency hired 448 people against an initial target of 1,100 according to the Intelligence and Security Committee of Parliament’s annual report . That target was then lowered to 979 “due to recruitment and vetting capacity issues,” but the agency still met only about 46% of the revised goal. The data marks the third consecutive year GCHQ has lowered its recruitment target due to challenges, according to previous ISC reports, although the most recent report inaccurately describes it as the second consecutive year of doing so. In 2022-23, the agency hired 586 people after cutting its target from 820 to 601. The following year, it hired 774 after loweri",
-    "link": "https://therecord.media/gchq-recruitment-problem-getting-worse"
   }
 ]
