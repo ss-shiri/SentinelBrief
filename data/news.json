@@ -1,5 +1,65 @@
 [
   {
+    "id": "336ceec959669796",
+    "published_at": "2026-12-29 07:50 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "title_en": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "summary_fa": "A maximum-severity security flaw impacting ByteDance UI-TARS , an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical fu",
+    "summary_en": "A maximum-severity security flaw impacting ByteDance UI-TARS , an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary comman",
+    "body": "A maximum-severity security flaw impacting ByteDance UI-TARS , an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security, which discovered and reported the flaw in June 2026, ByteDance merged a patch for the issue on GitHub, but never ported that fix to npm. As of November 9, 2026, the open-source GitHub project has been archived. It has over 4,100 forks and 39,600 stars. \"In HTTP mode, the MCP [Model Context Protocol] servers that ship with UI-TARS-desktop listen on every network interface and never ask for credentials,\" security researchers Yotam Perkal and Avishai Gonen said.",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+  },
+  {
+    "id": "8fe6a314a49ad23b",
+    "published_at": "2026-12-29 04:18 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "title_en": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "summary_fa": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatche",
+    "summary_en": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company sa",
+    "body": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of compromise.\" At least one organization is assessed to have been impacted by the flaw as of December 28, 2026, managed security platform Huntress said . The exploitation attempts have originated from the following IP addresses - The attack leverages a vulnerability known as Halo2Shell (no CVE) that grants administrator access on HaloPSA servers and gives the ability to run commands on the Windows server.",
+    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+  },
+  {
+    "id": "18b932981b1a278a",
+    "published_at": "2026-12-29 04:07 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "title_en": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "summary_fa": "Lantern , a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There i",
+    "summary_en": "Lantern , a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has use",
+    "body": "Lantern , a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on purpose. An installed copy of the app accepts an update only if it is signed with the certificate it already trusts, so a new key would cut those users off from updates until a separate migration teaches installed apps to accept it. No such migration has shipped. The choice matters most to people who install the app from lantern.io or GitHub because Google Play is blocked where they live. The developers have moved their Google Play uploads to a new key. That change covers Play submissions only.",
+    "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+  },
+  {
+    "id": "39372aef8ce2aa73",
+    "published_at": "2026-12-29 03:48 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "title_en": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "summary_fa": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential con",
+    "summary_en": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at org",
+    "body": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that reach far beyond it, including Active Directory and Microsoft Entra ID account passwords, Wi-Fi and VPN passwords pushed to devices through policies, and the certificates and tokens used for Apple device management. The company is treating \"every credential and key stored in the service for an affected customer\" as exposed, encrypted values included.",
+    "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+  },
+  {
+    "id": "cd50675f7fd3a1c5",
+    "published_at": "2026-12-29 03:36 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "title_en": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "summary_fa": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vuln",
+    "summary_en": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical.",
+    "body": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not determined which combination of flaws was used in them. It urges administrators to install one of the two releases and then check every installation for signs of compromise, including servers that have already been upgraded and servers that cannot be reached from the internet. All versions of NG and MF on Windows, Linux and macOS are affected. Hive, Pocket, Mobility Print and Print Deploy are not affected by the seven flaws.",
+    "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+  },
+  {
     "id": "76c963b2652e95cd",
     "published_at": "2026-12-28 19:15 UTC",
     "source": "The Record",
@@ -2338,65 +2398,5 @@
     "summary_en": "More than a dozen states are dealing with outages of their unemployment systems after cyberattacks took websites down or prompted vendors to take systems offline. The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on T",
     "body": "More than a dozen states are dealing with outages of their unemployment systems after cyberattacks took websites down or prompted vendors to take systems offline. The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday by the Associated Press and Washington Post . “The U.S. Department of Labor Office of Inspector General is aware of cybersecurity incidents affecting state workforce agencies and is taking swift action in coordination with our federal and state partners,” said Anthony D’Esposito, inspector general at the Department of Labor. “Through a whole-of-government response, we remain committed to safeguarding the integrity of these critical programs, protecting American workers and taxpayers, and holding those responsible accountable.”",
     "link": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
-  },
-  {
-    "id": "69d0710a8e03c5a6",
-    "published_at": "2026-12-11 16:28 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-    "title_en": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-    "summary_fa": "Security flaws in several internet-exposed government immigration systems have allowed anyone with a web connection to view passport and visa data for travelers worldwide, reject or approve visa requests and see watchlists. “White hat” security researcher Eaton Zveare found flaws",
-    "summary_en": "Security flaws in several internet-exposed government immigration systems have allowed anyone with a web connection to view passport and visa data for travelers worldwide, reject or approve visa requests and see watchlists. “White hat” security researcher Eaton Zveare found flaws in web code on the login pages for seve",
-    "body": "Security flaws in several internet-exposed government immigration systems have allowed anyone with a web connection to view passport and visa data for travelers worldwide, reject or approve visa requests and see watchlists. “White hat” security researcher Eaton Zveare found flaws in web code on the login pages for several countries’ immigration portals after he decided to search Bing for “backoffice admin login” in the fall of 2025. He stumbled across Nigeria’s back office passport system in the search results. Zveare published screenshots showing the Nigerian system’s vulnerabilities — now fixed — and said he published his work to expose weaknesses in passport systems that control sensitive personal data for people worldwide. Nigeria’s immigration system proved to be the most vulnerable of the countries studied, Zveare’s research report said, noting that “basically their entire border c",
-    "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare"
-  },
-  {
-    "id": "095ab5f724951c63",
-    "published_at": "2026-12-11 16:41 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "title_en": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "summary_fa": "Threat actors have been observed exploiting a critical security flaw in Vite , a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in questio",
-    "summary_en": "Threat actors have been observed exploiting a critical security flaw in Vite , a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), ",
-    "body": "Threat actors have been observed exploiting a critical security flaw in Vite , a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve arbitrary file reads and remote code execution by sending an HTTP request to a dev server. A fix for the security hole was released by Vite last month. \"Attackers abused virtual-module injection to stage a steganographic Rust loader hiding shellcode inside battery chemistry data tables,\" Palo Alto Networks Unit 42 said in an X post. According to the network security company, attack chains have been found to target exposed Vite dev servers as an entry point to execute arbitrary operating system com",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
-  },
-  {
-    "id": "31eb7cc5b0a21dd2",
-    "published_at": "2026-12-11 13:37 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "title_en": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "summary_fa": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed , according to Previdian . The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabil",
-    "summary_en": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed , according to Previdian . The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds rea",
-    "body": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed , according to Previdian . The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents of web.config, including its machineKey, which an attacker can use to run commands on the server. It was patched by Microsoft as part of its December 2026 Patch Tuesday updates. As of writing, Previdian has recorded 61 exploitation attempts from seven unique IP addresses located in China, Germany, Finland, India, South Korea, Switzerland, and the U.S.",
-    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-  },
-  {
-    "id": "7c327dc092d4ff17",
-    "published_at": "2026-12-11 12:40 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-    "title_en": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-    "summary_fa": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed a",
-    "summary_en": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confir",
-    "body": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera Apps, Pentera's agentic web app pentesting solution. What comes next traces each step of the agent's reasoning, from learning how checkout was supposed to work to proving that it didn't, and shows what engineering received to reproduce the attack and confirm the fix. An assessment starts with the application's URL and accounts for the user roles to be tested. Those accounts determine which functions the agents can reach and which permission boundaries they can probe. The scope also sets which actions t",
-    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
-  },
-  {
-    "id": "0034760ac7683959",
-    "published_at": "2026-12-11 12:00 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "title_en": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "summary_fa": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Micros",
-    "summary_en": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published t",
-    "body": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's own repositories, not in customer accounts. \"No data hosted within customer enterprises, organizations, or repositories was impacted,\" it said in the update. The exposed data is mainly operational and administrative, covering account setup, support, platform administration and configuration. Some records include names and business contact details. The company describes the amount as limited and has not said how many customers are affected.",
-    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
   }
 ]
