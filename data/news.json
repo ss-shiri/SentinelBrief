@@ -1,5 +1,29 @@
 [
   {
+    "id": "76c963b2652e95cd",
+    "published_at": "2026-12-28 19:15 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "University of Arizona delays classes after cyberattack",
+    "title_en": "University of Arizona delays classes after cyberattack",
+    "summary_fa": "A cyberattack on Christmas Eve forced the University of Arizona to shut down most campus systems and delay winter classes. The incident began on December 24 when the university removed access to all systems that require school-provided IDs and passwords — including Microsoft 365 ",
+    "summary_en": "A cyberattack on Christmas Eve forced the University of Arizona to shut down most campus systems and delay winter classes. The incident began on December 24 when the university removed access to all systems that require school-provided IDs and passwords — including Microsoft 365 and several other platforms. On Sunday e",
+    "body": "A cyberattack on Christmas Eve forced the University of Arizona to shut down most campus systems and delay winter classes. The incident began on December 24 when the university removed access to all systems that require school-provided IDs and passwords — including Microsoft 365 and several other platforms. On Sunday evening, the Tucson-based university said winter session classes will be delayed and campus WiFi is still down. “The university has mobilized the Critical Incident Response Team to assess potential impact on its operations, including online education, campus facilities and residence halls, events, health services, research, dining, enrollment, finance and human resources,” the university explained .",
+    "link": "https://therecord.media/arizona-cyberattack-university-ai"
+  },
+  {
+    "id": "e069af857f3c33eb",
+    "published_at": "2026-12-28 18:59 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "Cyberattack disrupts access to hundreds of scientific journals",
+    "title_en": "Cyberattack disrupts access to hundreds of scientific journals",
+    "summary_fa": "A vast trove of scientific research remains offline four days after a cyber attack was detected on Christmas Eve and there is no sign for when access will be restored. Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday ",
+    "summary_en": "A vast trove of scientific research remains offline four days after a cyber attack was detected on Christmas Eve and there is no sign for when access will be restored. Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence ",
+    "body": "A vast trove of scientific research remains offline four days after a cyber attack was detected on Christmas Eve and there is no sign for when access will be restored. Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach. The company has hired outside cyber experts to investigate the incident and said that upon learning of the breach it “took immediate action to protect data by proactively shutting down multiple systems and platforms.” Access will be restored in a “phased approach” starting this week, the press release said.",
+    "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+  },
+  {
     "id": "07f4c654b183c8ee",
     "published_at": "2026-12-28 17:15 UTC",
     "source": "The Record",
@@ -2374,29 +2398,5 @@
     "summary_en": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published t",
     "body": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's own repositories, not in customer accounts. \"No data hosted within customer enterprises, organizations, or repositories was impacted,\" it said in the update. The exposed data is mainly operational and administrative, covering account setup, support, platform administration and configuration. Some records include names and business contact details. The company describes the amount as limited and has not said how many customers are affected.",
     "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
-  },
-  {
-    "id": "2fec77c414a60cfb",
-    "published_at": "2026-12-11 09:19 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "title_en": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "summary_fa": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intellige",
-    "summary_en": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which att",
-    "body": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting telecommunications, aerospace, and other organizations in North America and Europe. The activity shares overlaps with a threat actor that Microsoft tracks as Storm-2562. \"In addition to exploiting a zero-day vulnerability, Plume Castle's campaigns are highly persistent; standard patching or rebooting alone will not evict the threat actor once access is established,\" the tech giant's threat intelligence and incident response teams said in a report shared with The Hacker News. \"The stealthy tradecraft, long-term a",
-    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
-  },
-  {
-    "id": "53c9a1ba5de77ea4",
-    "published_at": "2026-12-11 21:40 UTC",
-    "source": "Microsoft Security",
-    "country": "US",
-    "title_fa": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-    "title_en": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-    "summary_fa": "Research December 11 21 min read Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance By Jeremiah Jasmin , view all posts by this author and Microsoft Security Research , view all posts by this author Listen to this post / 1x Share Link copie",
-    "summary_en": "Research December 11 21 min read Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance By Jeremiah Jasmin , view all posts by this author and Microsoft Security Research , view all posts by this author Listen to this post / 1x Share Link copied to clipboard! Tags ASP.NET CVE-2026-10",
-    "body": "Research December 11 21 min read Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance By Jeremiah Jasmin , view all posts by this author and Microsoft Security Research , view all posts by this author Listen to this post / 1x Share Link copied to clipboard! Tags ASP.NET CVE-2026-105519 CVE-2026-142748 Threats i Microsoft Threat Intelligence analysts directly observed the use of ARTEX , an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks. AOFs combine vulnerability scanning, exploitation, and post-breach activity into fast, repeatable workflows that can adapt when initial attempts In this report, we provide immediate steps to reduce exposure and investigate exploitation. Microsoft Defender Antivirus detects known exploitation paths and, in supported configurations, provides b",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
   }
 ]
