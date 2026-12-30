@@ -1,5 +1,65 @@
 [
   {
+    "id": "ef0fe7962ef5d3e6",
+    "published_at": "2026-12-30 20:52 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+    "title_en": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+    "summary_fa": "The social media company Snap Inc. has agreed to $350 million in fines and a series of child safety reforms as part of a settlement with 39 state attorneys general who sued the firm for allegedly violating state consumer protection and federal child privacy laws. The proposed set",
+    "summary_en": "The social media company Snap Inc. has agreed to $350 million in fines and a series of child safety reforms as part of a settlement with 39 state attorneys general who sued the firm for allegedly violating state consumer protection and federal child privacy laws. The proposed settlement , announced Wednesday, includes ",
+    "body": "The social media company Snap Inc. has agreed to $350 million in fines and a series of child safety reforms as part of a settlement with 39 state attorneys general who sued the firm for allegedly violating state consumer protection and federal child privacy laws. The proposed settlement , announced Wednesday, includes significant changes to how the company’s Snapchat platform will treat minors, though critics say it falls far short of what is needed. The deal is the latest example of a social media company succumbing to pressure from law enforcement, politicians and consumers to do more to protect children. The deal will not become final until a court signs off, which is expected to happen prior to the February 1 date the settlement is set to take effect. The past year has been brutal for the social media sector, whose companies have settled or lost a wave of lawsuits from state attorney",
+    "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement"
+  },
+  {
+    "id": "35ee7988d77752d1",
+    "published_at": "2026-12-30 19:55 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "Rhode Island cancels New Year court dates after cyberattack",
+    "title_en": "Rhode Island cancels New Year court dates after cyberattack",
+    "summary_fa": "The government of Rhode Island has been forced to cancel court dates next week after a cyberattack took down the state judiciary’s website, email platforms and e-filing systems. The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief",
+    "summary_en": "The government of Rhode Island has been forced to cancel court dates next week after a cyberattack took down the state judiciary’s website, email platforms and e-filing systems. The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order sus",
+    "body": "The government of Rhode Island has been forced to cancel court dates next week after a cyberattack took down the state judiciary’s website, email platforms and e-filing systems. The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6. The suspension extends to the state’s Supreme Court, Superior Court, Family Court, District Court and Workers' Compensation Court but not the Rhode Island Traffic Tribunal In addition to the court date suspensions, the public portal showing court documents is also inaccessible and the juror communication platform is down . “Courts have been and will continue to be open and able to address emergency matters, as well as matters impacting liberty interests and public safety,” a court spokesperson said.",
+    "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+  },
+  {
+    "id": "b18a5dd09a13e722",
+    "published_at": "2026-12-30 18:30 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+    "title_en": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+    "summary_fa": "A Singapore nonprofit providing HIV prevention and treatment services on Tuesday said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country in recent days. An anonymous ",
+    "summary_en": "A Singapore nonprofit providing HIV prevention and treatment services on Tuesday said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country in recent days. An anonymous email sent to Action for AIDS (AfA) Sing",
+    "body": "A Singapore nonprofit providing HIV prevention and treatment services on Tuesday said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country in recent days. An anonymous email sent to Action for AIDS (AfA) Singapore on Monday claimed data had been taken from its Anonymous Testing Service and Mobile Testing Service registration systems, with the purported hackers demanding a ransom payment, according to an AfA statement . The nonprofit is working with authorities to assess whether the claims are valid and has begun notifying affected clients their data may have been exposed. The purported attack is the most recent in a wave of cyberattacks targeting organizations in the Southeast Asian financial hub known for its advanced digital economy. Since December 22, the state-owned lottery",
+    "link": "https://therecord.media/singapore-cyberattacks-hiv-ai"
+  },
+  {
+    "id": "5926567fcf4e7029",
+    "published_at": "2026-12-30 21:00 UTC",
+    "source": "Microsoft Security",
+    "country": "US",
+    "title_fa": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "title_en": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "summary_fa": "News December 30 8 min read Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks By Ron Pessner , view all posts by this author , Corporate Vice President Listen to this post / 1x Share Link copied to clipboard! Tags AOF Node.js Cont",
+    "summary_en": "News December 30 8 min read Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks By Ron Pessner , view all posts by this author , Corporate Vice President Listen to this post / 1x Share Link copied to clipboard! Tags AOF Node.js Content types News Products and services Mic",
+    "body": "News December 30 8 min read Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks By Ron Pessner , view all posts by this author , Corporate Vice President Listen to this post / 1x Share Link copied to clipboard! Tags AOF Node.js Content types News Products and services Microsoft Defender Microsoft Perc Each section helps security teams answer three questions: Am I exposed? Have I been compromised? How do I remove the attacker and help prevent their return? Abuse of trusted application integrations. Since December 18, 2026, Microsoft Defender Experts have investigated a campaign in which Storm-3429 signed in to Microsoft Entra ID tenants as Ivanti IT Service Management (ITSM) integrations, using credentials stored in Ivanti ITSM. Ivanti has confirmed that a database holding those credentials was acces A critical Node.js vulnerability. On Dece",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+  },
+  {
+    "id": "9ce54b3b9fb7d016",
+    "published_at": "2026-12-30 21:00 UTC",
+    "source": "Unit 42",
+    "country": "US",
+    "title_fa": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+    "title_en": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+    "summary_fa": "I recently tested the guardrails of an agentic offensive framework (AOF) named ARTEX. In this evaluation, the ARTEX AOF broke specific limits (guardrails) clearly stated in my initial prompt. Breaking these guardrails led to significant unauthorized actions. ARTEX is an open-sour",
+    "summary_en": "I recently tested the guardrails of an agentic offensive framework (AOF) named ARTEX. In this evaluation, the ARTEX AOF broke specific limits (guardrails) clearly stated in my initial prompt. Breaking these guardrails led to significant unauthorized actions. ARTEX is an open-source autonomous pentesting framework that ",
+    "body": "I recently tested the guardrails of an agentic offensive framework (AOF) named ARTEX. In this evaluation, the ARTEX AOF broke specific limits (guardrails) clearly stated in my initial prompt. Breaking these guardrails led to significant unauthorized actions. ARTEX is an open-source autonomous pentesting framework that has been weaponized at scale by attackers and is part of a larger AOF ecosystem of similar tools. While the original developer of ARTEX took down the GitHub repository where the code was stored in October 2026, many community forks and archived copies still exist, as well as a commercial  Defenders should use caution when deploying frameworks like ARTEX internally to test their systems. Why? Because a limit written in a prompt is a request and not a hard guardrail. Pointing an AOF at an environment you depend on is too risky unless something outside of the associated agents",
+    "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/"
+  },
+  {
     "id": "7b97206de5864340",
     "published_at": "2026-12-30 13:15 UTC",
     "source": "The Record",
@@ -2338,65 +2398,5 @@
     "summary_en": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber . The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access re",
     "body": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber . The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw hinges on an attacker having access to the Citrix NetScaler SVM Management interface. It was patched by Citrix in the following versions last week in the following versions -",
     "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
-  },
-  {
-    "id": "bd4e6024ad5c0d2f",
-    "published_at": "2026-12-14 18:45 UTC",
-    "source": "Microsoft Security",
-    "country": "US",
-    "title_fa": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-    "title_en": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-    "summary_fa": "Research December 14 19 min read Agentic offensive framework used in software supply chain attack affecting hundreds By Microsoft Security Research , view all posts by this author , Suriyaraj Natarajan , view all posts by this author , Geoff McDonald , view all posts by this auth",
-    "summary_en": "Research December 14 19 min read Agentic offensive framework used in software supply chain attack affecting hundreds By Microsoft Security Research , view all posts by this author , Suriyaraj Natarajan , view all posts by this author , Geoff McDonald , view all posts by this author and Caroline Royster , view all posts",
-    "body": "Research December 14 19 min read Agentic offensive framework used in software supply chain attack affecting hundreds By Microsoft Security Research , view all posts by this author , Suriyaraj Natarajan , view all posts by this author , Geoff McDonald , view all posts by this author and Caroline Royster , view all posts by this author Listen to this We observed the revision and re-delivery of the collection script seven times in under two hours, a pace consistent with agentic tooling. Each re-delivery occurred through the compromised updater, allowing the operator to change and re-run collection logic at scale without a new intrusion step. This campaign marks a notable progression in agentic a Microsoft has documented threat actors using agentic frameworks to discover exposed credentials, exploit internet-facing applications, and pursue follow-on access at machine speed. These capabilitie",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
-  },
-  {
-    "id": "2757765723e3f33a",
-    "published_at": "2026-12-15 15:00 UTC",
-    "source": "Unit 42",
-    "country": "US",
-    "title_fa": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-    "title_en": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-    "summary_fa": "Unit 42 researchers identified a campaign in which attackers used 16 malicious Open VSX extensions to typosquat popular Solidity extensions. These extensions delivered the payload URL from an unexpected source: Ethereum transactions from an attacker-controlled smart wallet. Solid",
-    "summary_en": "Unit 42 researchers identified a campaign in which attackers used 16 malicious Open VSX extensions to typosquat popular Solidity extensions. These extensions delivered the payload URL from an unexpected source: Ethereum transactions from an attacker-controlled smart wallet. Solidity is commonly used by Ethereum develop",
-    "body": "Unit 42 researchers identified a campaign in which attackers used 16 malicious Open VSX extensions to typosquat popular Solidity extensions. These extensions delivered the payload URL from an unexpected source: Ethereum transactions from an attacker-controlled smart wallet. Solidity is commonly used by Ethereum developers as the primary programming The malicious extensions functioned as real Solidity linters, while also: The cross-platform persistence mechanism targeted macOS, Linux and Windows operating systems (OS). Our technical analysis focuses on the Windows variant. In this variant, the malware retrieves its next-stage payload URL from an immutable Ethereum smart contract instead of a hardcoded domain. It then downloads a malicious Trojan that is hidden insid By the time we initiated our investigation in April 2026, the 16 extensions had already been removed from the Open VSX marke",
-    "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
-  },
-  {
-    "id": "ccf5d4842bbc465d",
-    "published_at": "2026-12-14 23:00 UTC",
-    "source": "Unit 42",
-    "country": "US",
-    "title_fa": "Booba Project: A New Extortion Group Targeting Healthcare",
-    "title_en": "Booba Project: A New Extortion Group Targeting Healthcare",
-    "summary_fa": "Unit 42 is tracking an emerging cybercriminal cluster designated CL-CRI-1316. The threat group behind this cluster operates publicly under the aliases Booba Project, Booba Team or Booba. First observed in mid-2026, this financially motivated group specializes in double-extortion ",
-    "summary_en": "Unit 42 is tracking an emerging cybercriminal cluster designated CL-CRI-1316. The threat group behind this cluster operates publicly under the aliases Booba Project, Booba Team or Booba. First observed in mid-2026, this financially motivated group specializes in double-extortion ransomware. It has rapidly gained notori",
-    "body": "Unit 42 is tracking an emerging cybercriminal cluster designated CL-CRI-1316. The threat group behind this cluster operates publicly under the aliases Booba Project, Booba Team or Booba. First observed in mid-2026, this financially motivated group specializes in double-extortion ransomware. It has rapidly gained notoriety for an aggressive operatio Booba Project was first observed on a Tor data-leak site in late June 2026. However, forensic disclosures from a listed victim indicate that initial network intrusions began as early as May 28, 2026. This early timeline is derived from public regulatory breach notifications filed by affected organizations rather than closed-source telemetry. While activity was relatively quiet in August and September, the group ramped up significantly in October 2026. As of Dec. 9, 2026, Booba Project had 95 victims actively listed on its data-leak site, while",
-    "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/"
-  },
-  {
-    "id": "0e76de49d6e8f5e6",
-    "published_at": "2026-12-14 20:00 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-    "title_en": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-    "summary_fa": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend. New Zealand Police worked with U.S. Homeland Security Investigations (HSI) and several other agencies ",
-    "summary_en": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend. New Zealand Police worked with U.S. Homeland Security Investigations (HSI) and several other agencies on the arrest and takedown of the ransom",
-    "body": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend. New Zealand Police worked with U.S. Homeland Security Investigations (HSI) and several other agencies on the arrest and takedown of the ransomware group, which was responsible for dozens of ransomware attacks on prominent government institutions globally. Kazu attacked at least 42 organizations over the last year and issued ransom demands ranging from $40,000 to $500,000. HSI said it took down an internet domain and seized servers “allegedly used to attack critical U.S. infrastructure and commit cybercrimes, as well as critical infrastructure in other countries for over a year.” The arrested suspect was not named and will be tried in Moroccan courts.",
-    "link": "https://therecord.media/ransomware-kazu-morocco-arrest"
-  },
-  {
-    "id": "17fa378716496565",
-    "published_at": "2026-12-14 17:09 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "International law enforcement maneuver takes down Akira ransomware gang",
-    "title_en": "International law enforcement maneuver takes down Akira ransomware gang",
-    "summary_fa": "The Akira ransomware gang was disrupted by an international coalition of law enforcement agencies last week, with at least one affiliate of the group arrested in Romania and hundreds of servers taken down. The U.S. Department of Justice said it worked with 12 countries across Eur",
-    "summary_en": "The Akira ransomware gang was disrupted by an international coalition of law enforcement agencies last week, with at least one affiliate of the group arrested in Romania and hundreds of servers taken down. The U.S. Department of Justice said it worked with 12 countries across Europe and Asia to target the group — which",
-    "body": "The Akira ransomware gang was disrupted by an international coalition of law enforcement agencies last week, with at least one affiliate of the group arrested in Romania and hundreds of servers taken down. The U.S. Department of Justice said it worked with 12 countries across Europe and Asia to target the group — which is responsible for more than 12,000 ransomware attacks and made a point of repeatedly holding American school districts hostage. The arrests and server takedown operations took place on December 9, according to Europol. “Alongside our partners, the FBI disrupted key infrastructure used by Akira, seized over $3 million in cryptocurrency, and warned more than 1,000 potential victims, allowing dozens to avoid encryption,” said Brett Leatherman, the bureau’s Cyber Branch operations director. Assistant Attorney General A. Tysen Duva said 1,650 notices to potential victims were ",
-    "link": "https://therecord.media/akira-ransomware-takedown"
   }
 ]
