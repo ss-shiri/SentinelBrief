@@ -1,5 +1,65 @@
 [
   {
+    "id": "1af127f6b73c87d0",
+    "published_at": "2026-12-30 22:00 UTC",
+    "source": "The Record",
+    "country": "US",
+    "title_fa": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+    "title_en": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+    "summary_fa": "U.S. cybersecurity and intelligence agencies on Wednesday named four cryptographic algorithms that organizations should upgrade from to protect their networks from threats driven by artificial intelligence. The public warning comes just weeks after the National Security Agency an",
+    "summary_en": "U.S. cybersecurity and intelligence agencies on Wednesday named four cryptographic algorithms that organizations should upgrade from to protect their networks from threats driven by artificial intelligence. The public warning comes just weeks after the National Security Agency and other entities warned that recent adva",
+    "body": "U.S. cybersecurity and intelligence agencies on Wednesday named four cryptographic algorithms that organizations should upgrade from to protect their networks from threats driven by artificial intelligence. The public warning comes just weeks after the National Security Agency and other entities warned that recent advances in the mathematical problem-solving abilities of A.I. models contained “real implications” for the encryption systems that protect digital information. Some of the world’s largest tech and AI companies — including Anthropic, OpenAI and Google — added to the sense of urgency when they issued a rare joint statement that they “strongly” supported the federal guidance and that governments and organizations should update their systems as soon as possible. The latest government alert does not reflect a newly worsening situation but is rather meant to provide additional detai",
+    "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+  },
+  {
+    "id": "9c845bf9e3d6259b",
+    "published_at": "2026-12-31 02:17 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "title_en": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "summary_fa": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years ",
+    "summary_en": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on ",
+    "body": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two curves. Nothing already signed is invalidated: verifying existing signatures and recomputing keys for information that is already protected stays permitted after the cutoff as what the schedule calls legacy use. The dates set what the agency approves under its guidelines, not a blanket legal deadline. In practice, whether they bind a given system depends on the laws, contracts, and compliance frameworks that incorporate the agency's guidance. The revised transition schedule , announced yesterday, applie",
+    "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+  },
+  {
+    "id": "cd3c4af9a45f903c",
+    "published_at": "2026-12-31 01:18 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "title_en": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "summary_fa": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and ",
+    "summary_en": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account ",
+    "body": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications were exposed, the company said. It has shut off the access and secured both employee accounts. The information that may have been exposed includes names, job titles, email addresses, phone numbers, and company names and addresses, as well as details of subscriptions, renewals, invoices, payments, and contracts. Records of customers' interactions with its sales and support teams may also be included. The company's security notice does not say how many customers are affected. Affected customers are bei",
+    "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+  },
+  {
+    "id": "72cff2753a73bd3f",
+    "published_at": "2026-12-31 01:14 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "title_en": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "summary_fa": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa , an AI agent harness that's assessed to be used by a Russian-speaking operator to b",
+    "summary_en": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa , an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on D",
+    "body": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa , an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/Tickets\" requests created tickets titled \"numa pentest probe,\" \"numa spoof probe,\" and \"numa impersonation.\" Each of these tickets carried the same justification in its body: authorized assessment, according to threat intelligence firm Lupovis. \"Each target [of Numa] gets an Operator agent that attacks and an Analyst agent that checks the work, under a rule book that calls every job 'authorized,'\" Lupovis told The Hacker News. \"We obtained the crew's working files (scripts, logs, and the API replies i",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+  },
+  {
+    "id": "10ccd2d4df5a03a6",
+    "published_at": "2026-12-30 12:00 UTC",
+    "source": "NCSC UK",
+    "country": "UK",
+    "title_fa": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+    "title_en": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+    "summary_fa": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance ",
+    "summary_en": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources",
+    "body": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources for individuals and organisations in the UK who have experienced an online scam or cyber attack. Find a range of products & services from NCSC and certified 3rd party suppliers Working with industry, government and academia to support the next generation of researchers, students and cyber security professionals",
+    "link": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
+  },
+  {
     "id": "ef0fe7962ef5d3e6",
     "published_at": "2026-12-30 20:52 UTC",
     "source": "The Record",
@@ -2338,65 +2398,5 @@
     "summary_en": "Ukrainian authorities have detained 42 people in two separate operations targeting fraudulent call centers that used dating websites, fake investment schemes and AI-generated deepfakes to trick victims into handing over their savings. The arrests come amid a widening crackdown on Ukraine’s fraudulent call center indust",
     "body": "Ukrainian authorities have detained 42 people in two separate operations targeting fraudulent call centers that used dating websites, fake investment schemes and AI-generated deepfakes to trick victims into handing over their savings. The arrests come amid a widening crackdown on Ukraine’s fraudulent call center industry, which has also exposed allegations of corruption within the country’s security and law enforcement agencies. The Security Service of Ukraine (SBU) said Monday that it had dismantled two networks of fraudulent call centers in the central Ukrainian city of Vinnytsia, detaining two organizers and 32 of their alleged accomplices, including minors. The suspects operated out of seven rented apartments across the city, which they had converted into improvised offices equipped with computers, mobile phones and internet access.",
     "link": "https://therecord.media/ukraine-sbu-operation-against-scam-centers"
-  },
-  {
-    "id": "e5e5175a43a84e8f",
-    "published_at": "2026-12-15 16:22 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-    "title_en": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-    "summary_fa": "Cybersecurity researchers have identified a software supply chain attack targeting the \" bex-co/bex \" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration",
-    "summary_en": "Cybersecurity researchers have identified a software supply chain attack targeting the \" bex-co/bex \" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's",
-    "body": "Cybersecurity researchers have identified a software supply chain attack targeting the \" bex-co/bex \" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub Actions build logs into an exfiltration channel that requires no outbound network connection,\" Socket said . Bex is an open-source, self-hosted deployment platform with about 219 forks and 2,000 GitHub stars. It's advertised as an AI-native alternative to Render. Analysis of the commits, authored under the repository maintainer's Git identity (\"puncsky\") and pushed directly to main without a pull request or review, shows that the attack ran in three stages over nearly two and a half hours.",
-    "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
-  },
-  {
-    "id": "5247cc6e271c72d1",
-    "published_at": "2026-12-15 16:10 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-    "title_en": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-    "summary_fa": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move an",
-    "summary_en": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers neve",
-    "body": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they belong to. Hardware wallet maker Ledger released fixes late last week for a flaw that could allow an attacker to derive Taproot private keys from public signatures. Neither the study nor the technical report the company published today mentions the other, and neither says whether any of the 678 keys came from the company's devices.",
-    "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
-  },
-  {
-    "id": "ff882365a0b94d61",
-    "published_at": "2026-12-15 14:27 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-    "title_en": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-    "summary_fa": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes , along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptiv",
-    "summary_en": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes , along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Con",
-    "body": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes , along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or share their personal information. Unfortunately, the update has also brought back a bug that Apple addressed with the release of iOS 26.6.1 and macOS 26.6.2 earlier this August, and remained so until iOS 27.2.1. Security researchers Talal Haj Bakry and Tommy Mysk have described the situation as a \"regression\" that causes iCloud Private Relay to leak a device's real IP address through WebTransport.",
-    "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
-  },
-  {
-    "id": "f03fed1bf40c91d7",
-    "published_at": "2026-12-15 12:40 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-    "title_en": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-    "summary_fa": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someon",
-    "summary_en": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporat",
-    "body": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader laun ANY.RUN’s 2026 Threat Report draws on 5.9 million Sandbox analyses and examines activity across six industries. For security leaders setting 2027 priorities, the findings show where to review detection coverage and what evidence analysts need to act, from a reported phishing link to a suspicious AI installer. Tycoon’s share of tracked phishing-kit detections fell from 52.44% in 2025 to 18.83% in 2026 . Sneaky2FA was close behind at 18.76% . EvilTokens, Kali365, and Forg365 were new entries in ANY.RUN’s 2026 phishing rankings. EvilTokens and Fo",
-    "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
-  },
-  {
-    "id": "be43deda5f256a3e",
-    "published_at": "2026-12-15 12:35 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-    "title_en": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-    "summary_fa": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber . The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypa",
-    "summary_en": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber . The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access re",
-    "body": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber . The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw hinges on an attacker having access to the Citrix NetScaler SVM Management interface. It was patched by Citrix in the following versions last week in the following versions -",
-    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
   }
 ]
