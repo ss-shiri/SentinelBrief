@@ -1,5 +1,41 @@
 [
   {
+    "id": "89d58f02ba4c732a",
+    "published_at": "2026-12-16 12:00 UTC",
+    "source": "NCSC UK",
+    "country": "UK",
+    "title_fa": "Supporting the UK through the migration to post-quantum cryptography",
+    "title_en": "Supporting the UK through the migration to post-quantum cryptography",
+    "summary_fa": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance ",
+    "summary_en": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources",
+    "body": "icons/chevron/16px/black Skip to main content Please enable JavaScript in your web browser to get the best experience. Home Utility navigation About NCSC Report an incident Contact us Open Search Menu Main navigation Advice & guidance Back Advice & guidance Our advice & guidance covers a broad range of topics Resources for individuals and organisations in the UK who have experienced an online scam or cyber attack. Find a range of products & services from NCSC and certified 3rd party suppliers Working with industry, government and academia to support the next generation of researchers, students and cyber security professionals",
+    "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
+  },
+  {
+    "id": "35dfc53915572846",
+    "published_at": "2026-12-31 20:00 UTC",
+    "source": "Microsoft Security",
+    "country": "US",
+    "title_fa": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "title_en": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "summary_fa": "Research December 31, 2026 6 min read Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash By David Weston , view all posts by this author , Corporate Vice President, AI Security Listen to this post / 1x Share Link copied to clipboard! Content types News Researc",
+    "summary_en": "Research December 31, 2026 6 min read Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash By David Weston , view all posts by this author , Corporate Vice President, AI Security Listen to this post / 1x Share Link copied to clipboard! Content types News Research Topics AI and agents Threat trends AI ",
+    "body": "Research December 31, 2026 6 min read Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash By David Weston , view all posts by this author , Corporate Vice President, AI Security Listen to this post / 1x Share Link copied to clipboard! Content types News Research Topics AI and agents Threat trends AI is fundamentally changing the  Recent research from CyberWarBench highlights an emerging economic asymmetry in AI-powered cyber operations. In controlled experiments, the highest-scoring open-weight attacker operated at a median inference cost of just $0.58 per run, while the highest-scoring defender, Claude Mythos 5.2, incurred a median inference cost of $13.05 per run, roughly Changing this equation requires advancing two frontiers of AI: what intelligence can accomplish and the cost of achieving those outcomes. As Microsoft CEO and Chairman Satya Nadella explores in The ",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+  },
+  {
+    "id": "6ae0d79938ab4d41",
+    "published_at": "2026-12-16 11:00 UTC",
+    "source": "Cisco Talos",
+    "country": "US",
+    "title_fa": "Bridging PR and cyber research with Blake Thompson Heuer",
+    "title_en": "Bridging PR and cyber research with Blake Thompson Heuer",
+    "summary_fa": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog ",
+    "summary_en": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Sec",
+    "body": "Intelligence Center Intelligence Center BACK Intelligence Search Email & Spam Trends Vulnerability Research Vulnerability Research BACK Vulnerability Reports Microsoft Advisories Incident Response Incident Response BACK Reactive Services Proactive Services Emergency Support Blog Support --> Search Blog --> --> More Security Resources Security Resou Amy Ciminnisi: Let's get started by learning a bit about your career trajectory. How did you get to where you are now? Cybersecurity PR is pretty niche. Blake Thompson Heuer: It's pretty niche and I came to the public relations business by way of journalism. I started my career actually as an intern way out in the Jerusalem bureau for the Associated Press before making my way to Washington D.C. and starting to cover cybersecurity. Back then it was all about the cloud migration. This is circa 2013,  There was a really cool opportunity to forge ",
+    "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/"
+  },
+  {
     "id": "315ebca130d9fa4d",
     "published_at": "2026-12-31 14:37 UTC",
     "source": "The Record",
@@ -2362,41 +2398,5 @@
     "summary_en": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu , a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it ",
     "body": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu , a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the screen. The notices began appearing today. The agency says it has never before warned users directly on their devices, and it has not said how many devices the notice has reached. The warning also removes nothing: an infected device still needs a clean firmware update. The genuine notice asks for nothing. It needs no tap on a link, no password, and no banking details, and a pop-up that asks for any of those is not the agency's.",
     "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-  },
-  {
-    "id": "898873e0863d0829",
-    "published_at": "2026-12-16 16:56 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-    "title_en": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-    "summary_fa": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language , including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the mai",
-    "summary_en": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language , including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to ta",
-    "body": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language , including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts and no malicious releases of the Python packages those tokens could publish, but gaps in its logging mean the theft of package server access logs cannot be ruled out. It is the second compromise of the project's CI secrets this year, and it spread because a sealing key exposed in the earlier incident was reused for ecosystem-wide secrets and leaked again.",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
-  },
-  {
-    "id": "49c7d4459aa91488",
-    "published_at": "2026-12-16 15:16 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "title_en": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "summary_fa": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was fir",
-    "summary_en": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager",
-    "body": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and only on approval does it receive the main implant,\" Bitdefender said . \"That implant arrives re-encrypted with a fresh key and locked to the computer name the stager reported, so a copy taken anywhere else exits immediately.\" The approval gate mechanism is significant as it evades sandboxes and ensures each download is unique, thereby defeating hash-based detection. If the server response is \"denied,\" no payload is released, and the stager exits.",
-    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
-  },
-  {
-    "id": "4bea77c72b8391a0",
-    "published_at": "2026-12-16 15:53 UTC",
-    "source": "Bellingcat",
-    "country": "Global",
-    "title_fa": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
-    "title_en": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
-    "summary_fa": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Sebastian Vandermeersch Sebastian is a researcher at Bellingcat, specialising in terrorism and civilian harm in conflict.",
-    "summary_en": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Sebastian Vandermeersch Sebastian is a researcher at Bellingcat, specialising in terrorism and civilian harm in conflict. He has investigated violence and human ",
-    "body": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Sebastian Vandermeersch Sebastian is a researcher at Bellingcat, specialising in terrorism and civilian harm in conflict. He has investigated violence and human rights abuses in the Middle Ea This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here . Livio Spani, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat’s volunteer community contributed to this report. In September, Kyrylo Budanov, the head of the Office of the President of Ukraine and former chief of Ukraine’s military intelligence agency (GUR), published a series of photographs on X, Facebook and Telegram. The country’s former “spymaster” said the images showed missions carried out by Ukrainian intellig",
-    "link": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/"
   }
 ]
