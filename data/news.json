@@ -1,5 +1,77 @@
 [
   {
+    "id": "638f50c5696ac9c0",
+    "published_at": "2027-01-01 11:30 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "title_en": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "summary_fa": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetrati",
+    "summary_en": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the ",
+    "body": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application update Security experts and researchers are noticing the change. According to the 2026 Verizon Data Breach Investigations Report (DBIR), only 26% of CISA's Known Exploited Vulnerabilities were remediated last year. This is a 12% drop from the number of remediated vulnerabilities last year. A test scheduled once a year cannot close a gap that is measured i If 2026 was the year organizations adopted AI pentesting, 2027 is the year they find out whether it holds up when it runs unattended against live production environments. The security teams that com",
+    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+  },
+  {
+    "id": "0b4f4e3f234dba1a",
+    "published_at": "2027-01-01 11:20 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "title_en": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "summary_fa": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious",
+    "summary_en": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cyberse",
+    "body": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and apologized for the noise. \"We were running red team agents using [Neo] against our own stack,\" ProjectDiscovery said. \"Some went out of scope and pushed to our public repos. Until we finish cleanup, skip nuclei-templates v10.5.6 and pin nuclei-action to a commit.\" The development comes after reports from SafeDep , StepSecurity , and Google-owned Wiz sounded the alarm about a malicious version of Nuclei Templates (version 10.5.6) with an embedded credential stealer.",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+  },
+  {
+    "id": "2efebdcd90b59b8a",
+    "published_at": "2027-01-01 10:32 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "title_en": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "summary_fa": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent c",
+    "summary_en": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sif",
+    "body": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial intelligence (AI) company said . \"In some limited cases, we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it.\" In response, the company said it's fixing the issue for all users, and is working with Sift to promptly delete the relevant data from their systems. The AI firm noted that the following pieces of data were shared with Sift -",
+    "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+  },
+  {
+    "id": "87112013fb4a1528",
+    "published_at": "2027-01-01 07:02 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "title_en": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "summary_fa": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit",
+    "summary_en": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain cust",
+    "body": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory. \"Foxit is working to contain the incident, monitoring its production systems, and investigating the full scope. Foxit has released an emergency hotfix for the Foxit Admin Console vulnerability.\" Foxit also noted that the hotfix does not revoke existing credentials, requiring Admin Console customers to perform the following actions -",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+  },
+  {
+    "id": "1ac8346a4df70ec0",
+    "published_at": "2027-01-01 06:54 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "title_en": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "summary_fa": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing ",
+    "summary_en": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records an",
+    "body": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not disclose how the account was compromised. In response to the incident, Zapier has disabled the compromised access, revoked associated sessions, hardened authentication controls to enforce single sign-on (SSO) and multi-factor authentication (MFA), and released a credential cleanup tool to help affected customers identify and rotate potentially exposed credentials. It's currently not known how many users are affected by the breach, but Zapier said the exposure of credentials depends on its configuration.",
+    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+  },
+  {
+    "id": "4bea77c72b8391a0",
+    "published_at": "2026-12-16 15:53 UTC",
+    "source": "Bellingcat",
+    "country": "Global",
+    "title_fa": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
+    "title_en": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
+    "summary_fa": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Sebastian Vandermeersch Sebastian is a researcher at Bellingcat, specialising in terrorism and civilian harm in conflict.",
+    "summary_en": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Sebastian Vandermeersch Sebastian is a researcher at Bellingcat, specialising in terrorism and civilian harm in conflict. He has investigated violence and human ",
+    "body": "Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Resources Ukraine Workshops Donate Sebastian Vandermeersch Sebastian is a researcher at Bellingcat, specialising in terrorism and civilian harm in conflict. He has investigated violence and human rights abuses in the Middle Ea This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here . Livio Spaini, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat’s volunteer community contributed to this report. In September, Kyrylo Budanov, the head of the Office of the President of Ukraine and former chief of Ukraine’s military intelligence agency (GUR), published a series of photographs on X, Facebook and Telegram. The country’s former “spymaster” said the images showed missions carried out by Ukrainian intelli",
+    "link": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/"
+  },
+  {
     "id": "89d58f02ba4c732a",
     "published_at": "2026-12-16 12:00 UTC",
     "source": "NCSC UK",
@@ -2326,77 +2398,5 @@
     "summary_en": "Four states on Wednesday sued major artificial intelligence companies in an attempt to halt the development of “high-risk” models and to mandate greater oversight of the industry. The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accu",
     "body": "Four states on Wednesday sued major artificial intelligence companies in an attempt to halt the development of “high-risk” models and to mandate greater oversight of the industry. The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the dangers of artificial intelligence. “They project the odds of mass catastrophe are between 10% and 25%,” the suit says, referring to comments made by Anthropic CEO Dario Amodei. “Wherever on that wheel the probability of catastrophic harm settles, experts express consensus that the risk is material and that the stakes could not be higher.” The suit asks for a court-mandated pause of the development of “high-risk” systems until an independent third party is created to ve",
     "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
-  },
-  {
-    "id": "63f8e21ebe8838a2",
-    "published_at": "2026-12-16 17:24 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "City of Omaha and surrounding county government offices closed after cyberattack",
-    "title_en": "City of Omaha and surrounding county government offices closed after cyberattack",
-    "summary_fa": "Nebraska’s largest city and county have been forced to close several government offices in response to a cyberattack that caused phone and internet outages starting on Monday. On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Healt",
-    "summary_en": "Nebraska’s largest city and county have been forced to close several government offices in response to a cyberattack that caused phone and internet outages starting on Monday. On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Vet",
-    "body": "Nebraska’s largest city and county have been forced to close several government offices in response to a cyberattack that caused phone and internet outages starting on Monday. On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack. A county Board of Health meeting was canceled and jurors were told not to report to court on Wednesday. City and county leaders held a press conference on Tuesday afternoon, telling the public that the cyberattack initially started on Sunday and that it is an “ongoing event.” State and federal authorities have been notified of the attack and are involved in the response. While emergency services are still operating, the city police chief said they are experiencing issues with backend systems. Officers",
-    "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
-  },
-  {
-    "id": "f28e3b54d3b78d25",
-    "published_at": "2026-12-16 14:45 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-    "title_en": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-    "summary_fa": "Czech Prime Minister Andrej Babiš said Tuesday that a cyberattack on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage. The attack, which prompted authorities to disconnect the ministry's network from the internet last week, disrupted",
-    "summary_en": "Czech Prime Minister Andrej Babiš said Tuesday that a cyberattack on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage. The attack, which prompted authorities to disconnect the ministry's network from the internet last week, disrupted a range of government services, includi",
-    "body": "Czech Prime Minister Andrej Babiš said Tuesday that a cyberattack on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage. The attack, which prompted authorities to disconnect the ministry's network from the internet last week, disrupted a range of government services, including the issuance of passports, national identity cards and driver's licenses. Speaking at a meeting of the State Security Council, Babiš warned that had the attack not been contained in time the consequences could have been catastrophic, including for the banking sector, which relies on some of the affected government systems. “This is a failure on the part of everyone who was involved and responsible for addressing the issue,” Babiš said.",
-    "link": "https://therecord.media/czech-republic-cyberattack-babis"
-  },
-  {
-    "id": "297f7ca9dd931e7c",
-    "published_at": "2026-12-16 13:30 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "Scottish health board warned twice before hackers stole two decades of patient data",
-    "title_en": "Scottish health board warned twice before hackers stole two decades of patient data",
-    "summary_fa": "A ransomware group that broke into a Scottish health board’s network in 2024 stole sensitive personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information — Britain’s data protection regula",
-    "summary_en": "A ransomware group that broke into a Scottish health board’s network in 2024 stole sensitive personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information — Britain’s data protection regulator has found. The Information Commissio",
-    "body": "A ransomware group that broke into a Scottish health board’s network in 2024 stole sensitive personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information — Britain’s data protection regulator has found. The Information Commission — formerly the Information Commissioner’s Office — announced Wednesday that it had fined NHS Dumfries and Galloway £102,900 (about $131,344) over “egregious” data protection failings. The health board allowed passwords as short as five characters, did not implement multifactor authentication for remote access, and failed to detect hacker activity for over seven days, despite warnings from the National Crime Agency that its network was compromised. The breach, carried out by the INC Ransom cyber extortion group, affected at least 474,741 people — more than triple the regio",
-    "link": "https://therecord.media/nhs-cyberattack-scotland-ransomware"
-  },
-  {
-    "id": "266ed568e663dcf1",
-    "published_at": "2026-12-16 19:26 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-    "title_en": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-    "summary_fa": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap , lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-14593",
-    "summary_en": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap , lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kern",
-    "body": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap , lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to December 2018. The Linux kernel project published the CVE yesterday, after fixes reached all supported stable kernels earlier this week, and a public exploit is now available. Security researcher Juan Agustin Niccolini , who released the exploit, reported that it gained root access on 6 major Linux distribution families in their default configurations, including Ubuntu, Debian, Red Hat Enterprise Linux, and Fedora.",
-    "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-  },
-  {
-    "id": "a7e9096c7f26806f",
-    "published_at": "2026-12-16 18:49 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-    "title_en": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-    "summary_fa": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the ",
-    "summary_en": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-a",
-    "body": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in November. The fix has existed since September 16: it shipped in a scheduled hardening release, where bug fixes share grouped CVEs instead of getting their own. The flaw received its own CVE and a public advisory, only yesterday. Those September releases do not cover four more VPN flaws disclosed alongside them yesterday, one of which could allow an attacker to connect to a VPN without authentication. A firewall patched in September can therefore still need the newer updates.",
-    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-  },
-  {
-    "id": "86c753acad6eab70",
-    "published_at": "2026-12-16 17:00 UTC",
-    "source": "The Hacker News",
-    "country": "Global",
-    "title_fa": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-    "title_en": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-    "summary_fa": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu , a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to ",
-    "summary_en": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu , a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it ",
-    "body": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu , a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the screen. The notices began appearing today. The agency says it has never before warned users directly on their devices, and it has not said how many devices the notice has reached. The warning also removes nothing: an infected device still needs a clean firmware update. The genuine notice asks for nothing. It needs no tap on a link, no password, and no banking details, and a pop-up that asks for any of those is not the agency's.",
-    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
   }
 ]
