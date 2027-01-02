@@ -1,5 +1,17 @@
 [
   {
+    "id": "b88022b942b5875a",
+    "published_at": "2027-01-02 01:52 UTC",
+    "source": "The Hacker News",
+    "country": "Global",
+    "title_fa": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "title_en": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "summary_fa": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI . The exploit code has been codenamed d0wnp0ur , a reference to an exploit ch",
+    "summary_en": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI . The exploit code has been codenamed d0wnp0ur , a reference to an exploit chain called sl0pra1n on which it's based.",
+    "body": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI . The exploit code has been codenamed d0wnp0ur , a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was published on December 27, 2026. The vulnerability relates to an out-of-bounds write flaw in WebKit that could result in memory corruption when processing maliciously crafted web content. It was patched by Apple in iOS 27.3 and iPadOS 27.3 last month. About 14 hours after the public release, threat actors are said to have weaponized it in real-world attacks and tweaked it at least 449 times over the next two days. That said, the exploit is unreliable in its current form, although it's unlikely to stay",
+    "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+  },
+  {
     "id": "638f50c5696ac9c0",
     "published_at": "2027-01-01 11:30 UTC",
     "source": "The Hacker News",
@@ -2386,17 +2398,5 @@
     "summary_en": "At least 30 Australian corporations and government agencies have suffered cyberattacks in the past two weeks, prompting the country’s prime minister to convene an emergency national cabinet meeting on the evolving crisis. “We are experiencing a sharp global surge in cyber hacks using AI,” Prime Minister Anthony Albanes",
     "body": "At least 30 Australian corporations and government agencies have suffered cyberattacks in the past two weeks, prompting the country’s prime minister to convene an emergency national cabinet meeting on the evolving crisis. “We are experiencing a sharp global surge in cyber hacks using AI,” Prime Minister Anthony Albanese told reporters Tuesday at the G20 summit in Miami. “It is unacceptable.” Albanese met with the CEOs of leading AI developers Google, Anthropic and OpenAI at the summit and “emphasized the importance of maintaining human agency, control, and transparency,” he said at a press conference , adding that “we must shape AI rather than have AI shape us.” The national cabinet meeting, which will be convened next week, will involve discussions about artificial intelligence and the recent cyber incidents, he said.",
     "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai"
-  },
-  {
-    "id": "f79b648e452accb4",
-    "published_at": "2026-12-16 18:54 UTC",
-    "source": "The Record",
-    "country": "US",
-    "title_fa": "States sue AI giants to halt development of new models",
-    "title_en": "States sue AI giants to halt development of new models",
-    "summary_fa": "Four states on Wednesday sued major artificial intelligence companies in an attempt to halt the development of “high-risk” models and to mandate greater oversight of the industry. The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, ",
-    "summary_en": "Four states on Wednesday sued major artificial intelligence companies in an attempt to halt the development of “high-risk” models and to mandate greater oversight of the industry. The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accu",
-    "body": "Four states on Wednesday sued major artificial intelligence companies in an attempt to halt the development of “high-risk” models and to mandate greater oversight of the industry. The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the dangers of artificial intelligence. “They project the odds of mass catastrophe are between 10% and 25%,” the suit says, referring to comments made by Anthropic CEO Dario Amodei. “Wherever on that wheel the probability of catastrophic harm settles, experts express consensus that the risk is material and that the stakes could not be higher.” The suit asks for a court-mandated pause of the development of “high-risk” systems until an independent third party is created to ve",
-    "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
   }
 ]
